@@ -20,7 +20,7 @@ The course is organized into three 5-week modules:
 
 ## View the Syllabus
 
-📖 **[View the complete syllabus here](https://[your-username].github.io/data-311-public/)**
+📖 **[View the complete syllabus here](https://roverhol.github.io/data-311-public/)**
 
 ## Contact
 
