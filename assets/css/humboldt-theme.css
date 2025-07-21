@@ -50,7 +50,7 @@ body, body.quarto-light, body.quarto-dark {
 
 /* Main content area with card-like appearance */
 #quarto-content > div {
-  background: var(--redwood-medium) !important;
+  background: var(--redwood-dark) !important;
   color: var(--sand-light) !important;
   padding: 2rem !important;
   border-radius: 8px !important;
@@ -300,17 +300,120 @@ a:hover {
   color: var(--sand-light);
 }
 
-/* Responsive design */
+/* Calendar-specific styling for a clean, minimalist look */
+
+/* Style for the main calendar container to ensure consistent theming */
+#course-calendar, .calendar {
+  padding: 2rem !important;
+  border-radius: 8px !important;
+  color: var(--sand-light) !important;
+}
+
+/* Weekly section headings - simple and elegant */
+#course-calendar h3,
+.calendar h3,
+h3[id*="week"] {
+  background: none !important;
+  border: none !important;
+  box-shadow: none !important;
+  border-bottom: 2px solid var(--forest-green) !important; /* Earthy accent */
+  color: var(--sand-light) !important;
+  padding: 0.5rem 0 !important;
+  margin: 2.5rem 0 1.5rem 0 !important; /* More space between weeks */
+  font-weight: 600 !important;
+  text-shadow: none !important;
+}
+
+/* Clean and minimalist calendar tables */
+#course-calendar table,
+.calendar table {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  width: 100% !important;
+  border-collapse: collapse !important; /* For clean lines */
+  margin: 0 !important;
+}
+
+/* Table headers with subtle coloring */
+#course-calendar table thead th,
+.calendar table thead th {
+  background: transparent !important;
+  color: var(--sage-green) !important; /* Softer color for headers */
+  border-bottom: 2px solid var(--forest-green) !important;
+  padding: 0.75rem !important;
+  text-align: left !important;
+  font-weight: 600 !important;
+}
+
+/* Table cells with very subtle row dividers */
+#course-calendar table tbody td,
+.calendar table tbody td {
+  background: transparent !important;
+  color: var(--sand-light) !important;
+  border-bottom: 1px solid var(--redwood-medium) !important;
+  padding: 1rem 0.75rem !important;
+  vertical-align: middle !important;
+}
+
+/* Subtle hover effect for table rows */
+#course-calendar table tbody tr:hover,
+.calendar table tbody tr:hover {
+  background: rgba(156, 169, 132, 0.1) !important; /* Faint sage green */
+}
+
+/* Ensure last row in a table has no bottom border */
+#course-calendar table tbody tr:last-child td,
+.calendar table tbody tr:last-child td {
+  border-bottom: none !important;
+}
+
+/* Links within the calendar */
+#course-calendar table a,
+.calendar table a {
+  color: var(--sage-green) !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  transition: color 0.2s ease-in-out;
+}
+
+#course-calendar table a:hover,
+.calendar table a:hover {
+  color: var(--redwood-light) !important;
+  text-decoration: underline !important;
+}
+
+/* Section dividers (hr) - clean and simple */
+#course-calendar hr,
+.calendar hr {
+  border: none !important;
+  height: 1px !important;
+  background-color: var(--redwood-medium) !important;
+  margin: 3rem 0 !important;
+}
+
+/* Responsive adjustments for mobile */
 @media (max-width: 768px) {
-  .page-header {
-    padding: 1rem 0;
+  #course-calendar, .calendar {
+    padding: 1rem !important;
   }
-  
-  .course-card {
-    padding: 1rem;
+
+  #course-calendar h3,
+  .calendar h3,
+  h3[id*="week"] {
+    margin: 2rem 0 1rem 0 !important;
+    font-size: 1.2rem !important;
   }
-  
-  .main-content {
-    padding: 1rem;
+
+  #course-calendar table,
+  .calendar table {
+    font-size: 0.95rem !important;
+  }
+
+  #course-calendar table thead th,
+  .calendar table thead th,
+  #course-calendar table tbody td,
+  .calendar table tbody td {
+    padding: 0.75rem 0.5rem !important;
   }
 } 
