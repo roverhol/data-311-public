@@ -4,63 +4,49 @@
     "href": "syllabus.html",
     "title": "Course Syllabus",
     "section": "",
-    "text": "Course Code: | DATA 311 |\nCourse Title: | Applied Data Analysis |\nCredits: | 3 |\nSemester: | Fall 2025 |\nInstructor: | Rosanna Overholser |\nOffice Hours: | [TBD] |\n\n\n\nThis course provides hands-on experience with applied data analysis techniques. Students will work with real-world data using PostgreSQL databases, create interactive dashboards with Streamlit, and implement predictive models using linear regression and K-Nearest Neighbors (KNN). The course is structured around three major projects that build upon each other.\n\n\n\nBy the end of this course, students will be able to:\n\nDesign and query relational databases using PostgreSQL\nCreate interactive data dashboards using Streamlit\nImplement and evaluate linear regression models\nApply K-Nearest Neighbors for classification tasks\nIntegrate database operations, visualization, and prediction in end-to-end data analysis workflows\n\n\n\n\n\n\n\n\n\n\n\n\nComponent\nWeight\nDescription\n\n\n\n\nStepping Stones\n40%\nIn-class formative assessment (quizzes, demos, discussions)\n\n\nLab Work\n15%\nHomework and skill-building exercises\n\n\nProject 1\n15%\nMajor project\n\n\nProject 2\n15%\nMajor project\n\n\nProject 3\n15%\nMajor project\n\n\n\n\n\n\n\nLaptop with VS Code and Python 3.8+ installed\nGithub Account\nAccess to course materials (provided)\n\n\n\n\n\n\n\npandas\nnumpy\nscikit-learn\nstreamlit\nplotly\npsycopg2\n\n\n\n\n\nDatabase: PostgreSQL\nDevelopment Environment: VS Code, Jupyter Notebooks, or similar\n\n\n\n\n\nAll work must be your own. Collaboration is encouraged for learning, but all submitted work must be original. Code sharing between students is not permitted.\n\n\n\n\nEmail: [your.email@university.edu]\nOffice: [Building/Room]\nOffice Hours: [Schedule]\n\n\n\n\n\n\n\n\nNext Steps\n\n\n\nView Course Calendar → to see the weekly schedule and materials.\n\n\nThis syllabus is subject to change with notice."
+    "text": "Course Code: | DATA 311 |\nCourse Title: | Applied Data Analysis |\nCredits: | 4 |\nSemester: | Fall 2025 |\nInstructor: | Rosanna Overholser |\nOffice Hours: | See Canvas |\n\n\n\nThis course provides hands-on experience with applied data analysis techniques. Students will work with real-world data using PostgreSQL databases, create interactive dashboards with Streamlit, and implement predictive models using linear regression and K-Nearest Neighbors (KNN). The course is structured around three major projects.\n\n\n\nBy the end of this course, students will be able to:\n\n\n\n\n\n\n\n\n\n\n\nComponent\nWeight\nDescription\n\n\n\n\nStepping Stones\n45%\nIn-class formative assessment (quizzes, demos, discussions)\n\n\nLab Work\n10%\nSkill-building exercises\n\n\nProject 1\n15%\nMajor project\n\n\nProject 2\n15%\nMajor project\n\n\nProject 3\n15%\nMajor project\n\n\n\n\n\n\n\nAccess to VS Code with Streamlit and Python 3.8+ installed (Anaconda recommended)\nGithub Account (free)\nSupabase Account (free)\nStreamlit Community Cloud Account (free)\nAccess to course materials (provided)\n\n\n\n\nView Course Calendar → to see the weekly schedule and materials."
   },
   {
     "objectID": "syllabus.html#course-information",
     "href": "syllabus.html#course-information",
     "title": "Course Syllabus",
     "section": "",
-    "text": "Course Code: | DATA 311 |\nCourse Title: | Applied Data Analysis |\nCredits: | 3 |\nSemester: | Fall 2025 |\nInstructor: | Rosanna Overholser |\nOffice Hours: | [TBD] |"
+    "text": "Course Code: | DATA 311 |\nCourse Title: | Applied Data Analysis |\nCredits: | 4 |\nSemester: | Fall 2025 |\nInstructor: | Rosanna Overholser |\nOffice Hours: | See Canvas |"
   },
   {
     "objectID": "syllabus.html#course-description",
     "href": "syllabus.html#course-description",
     "title": "Course Syllabus",
     "section": "",
-    "text": "This course provides hands-on experience with applied data analysis techniques. Students will work with real-world data using PostgreSQL databases, create interactive dashboards with Streamlit, and implement predictive models using linear regression and K-Nearest Neighbors (KNN). The course is structured around three major projects that build upon each other."
+    "text": "This course provides hands-on experience with applied data analysis techniques. Students will work with real-world data using PostgreSQL databases, create interactive dashboards with Streamlit, and implement predictive models using linear regression and K-Nearest Neighbors (KNN). The course is structured around three major projects."
   },
   {
     "objectID": "syllabus.html#learning-objectives",
     "href": "syllabus.html#learning-objectives",
     "title": "Course Syllabus",
     "section": "",
-    "text": "By the end of this course, students will be able to:\n\nDesign and query relational databases using PostgreSQL\nCreate interactive data dashboards using Streamlit\nImplement and evaluate linear regression models\nApply K-Nearest Neighbors for classification tasks\nIntegrate database operations, visualization, and prediction in end-to-end data analysis workflows"
+    "text": "By the end of this course, students will be able to:"
   },
   {
     "objectID": "syllabus.html#assessment-structure",
     "href": "syllabus.html#assessment-structure",
     "title": "Course Syllabus",
     "section": "",
-    "text": "Component\nWeight\nDescription\n\n\n\n\nStepping Stones\n40%\nIn-class formative assessment (quizzes, demos, discussions)\n\n\nLab Work\n15%\nHomework and skill-building exercises\n\n\nProject 1\n15%\nMajor project\n\n\nProject 2\n15%\nMajor project\n\n\nProject 3\n15%\nMajor project"
+    "text": "Component\nWeight\nDescription\n\n\n\n\nStepping Stones\n45%\nIn-class formative assessment (quizzes, demos, discussions)\n\n\nLab Work\n10%\nSkill-building exercises\n\n\nProject 1\n15%\nMajor project\n\n\nProject 2\n15%\nMajor project\n\n\nProject 3\n15%\nMajor project"
   },
   {
     "objectID": "syllabus.html#required-materials",
     "href": "syllabus.html#required-materials",
     "title": "Course Syllabus",
     "section": "",
-    "text": "Laptop with VS Code and Python 3.8+ installed\nGithub Account\nAccess to course materials (provided)"
+    "text": "Access to VS Code with Streamlit and Python 3.8+ installed (Anaconda recommended)\nGithub Account (free)\nSupabase Account (free)\nStreamlit Community Cloud Account (free)\nAccess to course materials (provided)"
   },
   {
-    "objectID": "syllabus.html#technical-requirements",
-    "href": "syllabus.html#technical-requirements",
+    "objectID": "syllabus.html#quick-links",
+    "href": "syllabus.html#quick-links",
     "title": "Course Syllabus",
     "section": "",
-    "text": "pandas\nnumpy\nscikit-learn\nstreamlit\nplotly\npsycopg2\n\n\n\n\n\nDatabase: PostgreSQL\nDevelopment Environment: VS Code, Jupyter Notebooks, or similar"
-  },
-  {
-    "objectID": "syllabus.html#academic-integrity",
-    "href": "syllabus.html#academic-integrity",
-    "title": "Course Syllabus",
-    "section": "",
-    "text": "All work must be your own. Collaboration is encouraged for learning, but all submitted work must be original. Code sharing between students is not permitted."
-  },
-  {
-    "objectID": "syllabus.html#contact-information",
-    "href": "syllabus.html#contact-information",
-    "title": "Course Syllabus",
-    "section": "",
-    "text": "Email: [your.email@university.edu]\nOffice: [Building/Room]\nOffice Hours: [Schedule]\n\n\n\n\n\n\n\n\nNext Steps\n\n\n\nView Course Calendar → to see the weekly schedule and materials.\n\n\nThis syllabus is subject to change with notice."
+    "text": "View Course Calendar → to see the weekly schedule and materials."
   },
   {
     "objectID": "readings/template.html",
@@ -378,39 +364,32 @@
     "text": "Component\nPoints\nCriteria\n\n\n\n\n[Component 1]\n[X]\n[Criteria]\n\n\n[Component 2]\n[X]\n[Criteria]\n\n\n[Component 3]\n[X]\n[Criteria]\n\n\nTotal\n[X]"
   },
   {
-    "objectID": "calendar.html",
-    "href": "calendar.html",
-    "title": "Course Calendar",
-    "section": "",
-    "text": "Day\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nAug 25\nTopic TBD\nLecture | Reading\n\n\nWednesday\nAug 27\nTopic TBD\nLecture | Reading\n\n\nThursday\nAug 28\nLab: Topic TBD\nLab\n\n\nFriday\nAug 29\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 2\nLabor Day - No Class\n-\n\n\nWednesday\nSep 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 5\nLab: Topic TBD\nLab\n\n\nFriday\nSep 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 9\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 11\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 12\nLab: Topic TBD\nLab\n\n\nFriday\nSep 13\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 16\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 18\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 19\nLab: Topic TBD\nLab\n\n\nFriday\nSep 20\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 23\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 25\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 26\nLab: Topic TBD\nLab\n\n\nFriday\nSep 27\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 30\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 2\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 3\nLab: Topic TBD\nLab\n\n\nFriday\nOct 4\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 7\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 9\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 10\nLab: Topic TBD\nLab\n\n\nFriday\nOct 11\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 14\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 16\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 17\nLab: Topic TBD\nLab\n\n\nFriday\nOct 18\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 21\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 23\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 24\nLab: Topic TBD\nLab\n\n\nFriday\nOct 25\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 28\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 30\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 31\nLab: Topic TBD\nLab\n\n\nFriday\nNov 1\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 4\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 6\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 7\nLab: Topic TBD\nLab\n\n\nFriday\nNov 8\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 11\nVeterans Day - No Class\n-\n\n\nWednesday\nNov 13\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 14\nLab: Topic TBD\nLab\n\n\nFriday\nNov 15\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 18\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 20\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 21\nLab: Topic TBD\nLab\n\n\nFriday\nNov 22\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 25\nThanksgiving Break - No Class\n-\n\n\nWednesday\nNov 27\nThanksgiving Break - No Class\n-\n\n\nThursday\nNov 28\nThanksgiving Break - No Class\n-\n\n\nFriday\nNov 29\nThanksgiving Break - No Class\n-\n\n\nWeekly\n-\nNo Stepping Stone\n-\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 2\nTopic TBD\nLecture | Reading\n\n\nWednesday\nDec 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nDec 5\nLab: Topic TBD\nLab\n\n\nFriday\nDec 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 9\nTopic TBD\nLecture | Reading\n\n\nWednesday\nDec 11\nTopic TBD\nLecture | Reading\n\n\nThursday\nDec 12\nLab: Topic TBD\nLab\n\n\nFriday\nDec 13\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nTBD\nTBD\nFinal Presentations\nFinal project presentations\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nEvent\nDate\nNotes\n\n\n\n\nProject 1 Due\nSeptember 30\nDatabase and visualization project\n\n\nProject 2 Due\nOctober 28\nMachine learning classification project\n\n\nProject 3 Due\nDecember 2\nEnd-to-end data analysis project\n\n\nLabor Day\nSeptember 2\nNo Class\n\n\nVeterans Day\nNovember 11\nNo Class\n\n\nThanksgiving Break\nNovember 25-29\nNo Class\n\n\nFinal Exam Period\nDecember 16\nFinal project presentations\n\n\n\n\n\n\n\nCourse Home - Return to the DATA 311 homepage\nCourse Syllabus - Course information and policies\nLearning Outcomes - Course objectives\n\n\n\n\n\nThis schedule is subject to change. Please check back often for updates."
-  },
-  {
     "objectID": "calendar.html#fall-2025-schedule",
     "href": "calendar.html#fall-2025-schedule",
     "title": "Course Calendar",
-    "section": "",
-    "text": "Day\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nAug 25\nTopic TBD\nLecture | Reading\n\n\nWednesday\nAug 27\nTopic TBD\nLecture | Reading\n\n\nThursday\nAug 28\nLab: Topic TBD\nLab\n\n\nFriday\nAug 29\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 2\nLabor Day - No Class\n-\n\n\nWednesday\nSep 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 5\nLab: Topic TBD\nLab\n\n\nFriday\nSep 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 9\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 11\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 12\nLab: Topic TBD\nLab\n\n\nFriday\nSep 13\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 16\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 18\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 19\nLab: Topic TBD\nLab\n\n\nFriday\nSep 20\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 23\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 25\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 26\nLab: Topic TBD\nLab\n\n\nFriday\nSep 27\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 30\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 2\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 3\nLab: Topic TBD\nLab\n\n\nFriday\nOct 4\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 7\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 9\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 10\nLab: Topic TBD\nLab\n\n\nFriday\nOct 11\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 14\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 16\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 17\nLab: Topic TBD\nLab\n\n\nFriday\nOct 18\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 21\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 23\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 24\nLab: Topic TBD\nLab\n\n\nFriday\nOct 25\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 28\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 30\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 31\nLab: Topic TBD\nLab\n\n\nFriday\nNov 1\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 4\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 6\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 7\nLab: Topic TBD\nLab\n\n\nFriday\nNov 8\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 11\nVeterans Day - No Class\n-\n\n\nWednesday\nNov 13\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 14\nLab: Topic TBD\nLab\n\n\nFriday\nNov 15\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 18\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 20\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 21\nLab: Topic TBD\nLab\n\n\nFriday\nNov 22\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 25\nThanksgiving Break - No Class\n-\n\n\nWednesday\nNov 27\nThanksgiving Break - No Class\n-\n\n\nThursday\nNov 28\nThanksgiving Break - No Class\n-\n\n\nFriday\nNov 29\nThanksgiving Break - No Class\n-\n\n\nWeekly\n-\nNo Stepping Stone\n-\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 2\nTopic TBD\nLecture | Reading\n\n\nWednesday\nDec 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nDec 5\nLab: Topic TBD\nLab\n\n\nFriday\nDec 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 9\nTopic TBD\nLecture | Reading\n\n\nWednesday\nDec 11\nTopic TBD\nLecture | Reading\n\n\nThursday\nDec 12\nLab: Topic TBD\nLab\n\n\nFriday\nDec 13\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nTBD\nTBD\nFinal Presentations\nFinal project presentations"
+    "section": "Fall 2025 Schedule",
+    "text": "Fall 2025 Schedule\n\nWeek 1 (August 25-29)\n\n\n\n\nDay\n\n\nDate\n\n\nTopic\n\n\nMaterials\n\n\n\n\n\n\nMonday\n\n\nAug 25\n\n\nTopic TBD\n\n\nLecture | Reading\n\n\n\n\nWednesday\n\n\nAug 27\n\n\nTopic TBD\n\n\nLecture | Reading\n\n\n\n\nThursday\n\n\nAug 28\n\n\nLab: Topic TBD\n\n\nLab\n\n\n\n\nFriday\n\n\nAug 29\n\n\nTopic TBD\n\n\nLecture | Reading\n\n\n\n\nWeekly\n\n\n-\n\n\nStepping Stone: Topic TBD\n\n\nStepping Stone"
   },
   {
     "objectID": "calendar.html#important-dates",
     "href": "calendar.html#important-dates",
     "title": "Course Calendar",
-    "section": "",
-    "text": "Event\nDate\nNotes\n\n\n\n\nProject 1 Due\nSeptember 30\nDatabase and visualization project\n\n\nProject 2 Due\nOctober 28\nMachine learning classification project\n\n\nProject 3 Due\nDecember 2\nEnd-to-end data analysis project\n\n\nLabor Day\nSeptember 2\nNo Class\n\n\nVeterans Day\nNovember 11\nNo Class\n\n\nThanksgiving Break\nNovember 25-29\nNo Class\n\n\nFinal Exam Period\nDecember 16\nFinal project presentations"
+    "section": "\nImportant Dates\n",
+    "text": "Important Dates\n\n\n\n\n\nEvent\n\n\nDate\n\n\nNotes\n\n\n\n\n\n\nProject 1 Due\n\n\nSeptember 30\n\n\nDatabase and visualization project\n\n\n\n\nProject 2 Due\n\n\nOctober 28\n\n\nMachine learning classification project\n\n\n\n\nProject 3 Due\n\n\nDecember 2\n\n\nEnd-to-end data analysis project\n\n\n\n\nLabor Day\n\n\nSeptember 2\n\n\nNo Class\n\n\n\n\nVeterans Day\n\n\nNovember 11\n\n\nNo Class\n\n\n\n\nThanksgiving Break\n\n\nNovember 25-29\n\n\nNo Class\n\n\n\n\nFinal Exam Period\n\n\nDecember 16\n\n\nFinal project presentations"
   },
   {
     "objectID": "calendar.html#quick-links",
     "href": "calendar.html#quick-links",
     "title": "Course Calendar",
-    "section": "",
-    "text": "Course Home - Return to the DATA 311 homepage\nCourse Syllabus - Course information and policies\nLearning Outcomes - Course objectives"
+    "section": "\nQuick Links\n",
+    "text": "Quick Links\n\n\n\n\n\nLink\n\n\nDescription\n\n\n\n\n\n\nCourse Home\n\n\nReturn to the DATA 311 homepage\n\n\n\n\nCourse Syllabus\n\n\nCourse information and policies\n\n\n\n\nLearning Outcomes\n\n\nCourse objectives"
   },
   {
     "objectID": "calendar.html#note",
     "href": "calendar.html#note",
     "title": "Course Calendar",
-    "section": "",
-    "text": "This schedule is subject to change. Please check back often for updates."
+    "section": "\nNote\n",
+    "text": "Note\n\n\nThis schedule is subject to change. Please check back often for updates."
   },
   {
     "objectID": "stepping-stones/week-01/activity-template.html",
@@ -774,7 +753,7 @@
     "href": "index.html",
     "title": "DATA 311 - Applied Data Analysis",
     "section": "",
-    "text": "Welcome to DATA 311: Applied Data Analysis! In this course, you’ll build on your previous experience with database design, data visualization, and predictive modeling to tackle three real-world data analysis problems.\n\n\n\nCourse Calendar - Weekly schedule and course materials\nCourse Syllabus - Detailed course information and policies\nLearning Outcomes - What you’ll learn in this course\n\n\n\n\nCourse: DATA 311 - Applied Data Analysis\nTerm: Fall 2025\nCredits: 4 units\n\n\n\nInstructor: Dr. Rosanna Overholser\nOffice: BSS 334\nEmail: rho3 at humboldt.edu\nOffice Hours: See Canvas for times\n\n\n\nThis course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Database and visualization project (15%)\nProject 2: Machine learning classification project (15%)\n\nProject 3: End-to-end data analysis project (15%)\n\n\n\n\n\nStepping Stones: In-class formative assessment (40%)\nLab Work: Homework and skill-building exercises (15%)\n\n\n\n\n\nYou’ll work with: - Python for data analysis and programming - SQL for database management - Streamlit for interactive applications - Git for version control - Quarto for communication and documentation"
+    "text": "Welcome to DATA 311: Applied Data Analysis! In this course, you’ll build on your previous experience with database design, data visualization, and predictive modeling to tackle three problems.\n\n\n\nCourse Calendar - Weekly schedule and course materials\nCourse Syllabus - Detailed course information and policies\nLearning Outcomes - What you’ll learn in this course\n\n\n\n\nCourse: DATA 311 - Applied Data Analysis\nTerm: Fall 2025\nCredits: 4 units\n\n\n\nInstructor: Dr. Rosanna Overholser\nOffice: BSS 334\nEmail: rho3 at humboldt.edu\nOffice Hours: See Canvas for times\n\n\n\nThis course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Data Storage project (15%)\nProject 2: Data Visualization project (15%)\nProject 3: Prediction project (15%)\n\n\n\n\n\nStepping Stones: formative assessments, tested weekly in class (45%)\nLab Work: Skill-building exercises (10%)"
   },
   {
     "objectID": "index.html#quick-start",
@@ -802,13 +781,6 @@
     "href": "index.html#course-grades",
     "title": "DATA 311 - Applied Data Analysis",
     "section": "",
-    "text": "This course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Database and visualization project (15%)\nProject 2: Machine learning classification project (15%)\n\nProject 3: End-to-end data analysis project (15%)\n\n\n\n\n\nStepping Stones: In-class formative assessment (40%)\nLab Work: Homework and skill-building exercises (15%)"
-  },
-  {
-    "objectID": "index.html#tools-technology",
-    "href": "index.html#tools-technology",
-    "title": "DATA 311 - Applied Data Analysis",
-    "section": "",
-    "text": "You’ll work with: - Python for data analysis and programming - SQL for database management - Streamlit for interactive applications - Git for version control - Quarto for communication and documentation"
+    "text": "This course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Data Storage project (15%)\nProject 2: Data Visualization project (15%)\nProject 3: Prediction project (15%)\n\n\n\n\n\nStepping Stones: formative assessments, tested weekly in class (45%)\nLab Work: Skill-building exercises (10%)"
   }
 ]

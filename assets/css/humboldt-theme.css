@@ -310,6 +310,9 @@ a:hover {
 }
 
 /* Weekly section headings - simple and elegant */
+#course-calendar h2,
+.calendar h2,
+h2[id*="week"],
 #course-calendar h3,
 .calendar h3,
 h3[id*="week"] {
@@ -326,7 +329,8 @@ h3[id*="week"] {
 
 /* Clean and minimalist calendar tables */
 #course-calendar table,
-.calendar table {
+.calendar table,
+table {
   background: transparent !important;
   border: none !important;
   box-shadow: none !important;
@@ -337,7 +341,9 @@ h3[id*="week"] {
 
 /* Table headers with subtle coloring */
 #course-calendar table thead th,
-.calendar table thead th {
+.calendar table thead th,
+table thead th,
+th {
   background: transparent !important;
   color: var(--sage-green) !important; /* Softer color for headers */
   border-bottom: 2px solid var(--forest-green) !important;
@@ -348,7 +354,9 @@ h3[id*="week"] {
 
 /* Table cells with very subtle row dividers */
 #course-calendar table tbody td,
-.calendar table tbody td {
+.calendar table tbody td,
+table tbody td,
+td {
   background: transparent !important;
   color: var(--sand-light) !important;
   border-bottom: 1px solid var(--redwood-medium) !important;
@@ -358,7 +366,9 @@ h3[id*="week"] {
 
 /* Subtle hover effect for table rows */
 #course-calendar table tbody tr:hover,
-.calendar table tbody tr:hover {
+.calendar table tbody tr:hover,
+table tbody tr:hover,
+tr:hover {
   background: rgba(156, 169, 132, 0.1) !important; /* Faint sage green */
 }
 
@@ -398,6 +408,9 @@ h3[id*="week"] {
     padding: 1rem !important;
   }
 
+  #course-calendar h2,
+  .calendar h2,
+  h2[id*="week"],
   #course-calendar h3,
   .calendar h3,
   h3[id*="week"] {
@@ -416,4 +429,30 @@ h3[id*="week"] {
   .calendar table tbody td {
     padding: 0.75rem 0.5rem !important;
   }
+}
+
+/* Week visibility control - hide weeks beyond the current week */
+.week-2, .week-3, .week-4, .week-5, .week-6, .week-7, .week-8, .week-9, .week-10,
+.week-11, .week-12, .week-13, .week-14, .week-15, .week-16, .week-17 {
+  display: none !important;
+}
+
+/* Override Bootstrap table styling more aggressively */
+.table, .table-striped, .table-bordered, .table-hover {
+  background-color: transparent !important;
+  color: var(--sand-light) !important;
+}
+
+.table > :not(caption) > * > * {
+  background-color: transparent !important;
+  color: var(--sand-light) !important;
+  border-color: var(--redwood-medium) !important;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  background-color: transparent !important;
+}
+
+.table-hover > tbody > tr:hover > * {
+  background-color: rgba(156, 169, 132, 0.1) !important;
 } 
