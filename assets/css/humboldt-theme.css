@@ -253,12 +253,16 @@ a:hover {
 
 /* Callouts */
 .callout-note {
-  background: linear-gradient(135deg, var(--redwood-medium) 0%, var(--redwood-dark) 100%);
-  border-left: 4px solid var(--sage-green);
-  padding: 1rem;
-  margin: 1rem 0;
-  border-radius: 4px;
-  color: var(--sand-light);
+  background: linear-gradient(135deg, var(--redwood-medium) 0%, var(--redwood-dark) 100%) !important;
+  border-left: 4px solid var(--sage-green) !important;
+  border-right: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  padding: 1rem !important;
+  margin: 1rem 0 !important;
+  border-radius: 4px !important;
+  color: var(--sand-light) !important;
+  box-shadow: none !important;
 }
 
 .callout-tip {
@@ -441,6 +445,32 @@ tr:hover {
 .table, .table-striped, .table-bordered, .table-hover {
   background-color: transparent !important;
   color: var(--sand-light) !important;
+}
+
+/* Override Bootstrap callout styling */
+.callout, .callout-note, .callout-tip, .callout-warning, .callout-important {
+  border-right: none !important;
+  border-top: none !important;
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+/* Remove Bootstrap callout header styling */
+.callout-header, .callout-note .callout-header, .callout-tip .callout-header {
+  background: none !important;
+  border: none !important;
+  border-bottom: none !important;
+  color: var(--sand-light) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.callout-note {
+  border-left: 4px solid var(--sage-green) !important;
+}
+
+.callout-tip {
+  border-left: 4px solid var(--redwood-light) !important;
 }
 
 .table > :not(caption) > * > * {
