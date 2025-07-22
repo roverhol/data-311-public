@@ -4,7 +4,7 @@
     "href": "syllabus.html",
     "title": "Course Syllabus",
     "section": "",
-    "text": "Course Code: | DATA 311 |\nCourse Title: | Applied Data Analysis |\nCredits: | 4 |\nSemester: | Fall 2025 |\nInstructor: | Rosanna Overholser |\nOffice Hours: | See Canvas |\n\n\n\nThis course provides hands-on experience with applied data analysis techniques. Students will work with real-world data using PostgreSQL databases, create interactive dashboards with Streamlit, and implement predictive models using linear regression and K-Nearest Neighbors (KNN). The course is structured around three major projects.\n\n\n\nBy the end of this course, students will be able to:\n\n\n\n\n\n\n\n\n\n\n\nComponent\nWeight\nDescription\n\n\n\n\nStepping Stones\n45%\nIn-class formative assessment (quizzes, demos, discussions)\n\n\nLab Work\n10%\nSkill-building exercises\n\n\nProject 1\n15%\nMajor project\n\n\nProject 2\n15%\nMajor project\n\n\nProject 3\n15%\nMajor project\n\n\n\n\n\n\n\nAccess to VS Code with Streamlit and Python 3.8+ installed (Anaconda recommended)\nGithub Account (free)\nSupabase Account (free)\nStreamlit Community Cloud Account (free)\nAccess to course materials (provided)\n\n\n\n\nView Course Calendar → to see the weekly schedule and materials."
+    "text": "Course Code: | DATA 311 |\nCourse Title: | Applied Data Analysis |\nCredits: | 4 |\nSemester: | Fall 2025 |\nInstructor: | Rosanna Overholser |\nOffice Hours: | See Canvas |\n\n\n\nThis course provides hands-on experience with applied data analysis techniques. Students will work with real-world data using PostgreSQL databases, create interactive dashboards with Streamlit, and implement predictive models using linear regression and K-Nearest Neighbors (KNN). The course is structured around three major projects that build professional data science skills.\n\n\n\n\n\nDesign and implement a data collection system for campus waste audits. Work with facilities staff to define sustainability metrics, create both Google Sheets and PostgreSQL solutions, and deliver a professional report with quantitative recommendations.\n\n\n\nBuild a deployable Streamlit dashboard for student transportation data. Practice data cleaning and privacy protection, create interactive visualizations, and deploy to Streamlit Community Cloud with comprehensive documentation.\n\n\n\nImplement machine learning models for biomass prediction using linear regression and kNN. Work with research scientists to select evaluation metrics, perform feature engineering, and quantify prediction uncertainty with reproducible documentation.\n\n\n\n\nBy the end of this course, students will be able to:\n\n\n\n\n\n\n\n\n\n\n\nComponent\nWeight\nDescription\n\n\n\n\nStepping Stones\n45%\nIn-class formative assessment (quizzes, demos, discussions)\n\n\nLab Work\n10%\nSkill-building exercises\n\n\nProject 1\n15%\nMajor project\n\n\nProject 2\n15%\nMajor project\n\n\nProject 3\n15%\nMajor project\n\n\n\n\n\n\n\nPython 3.8+ with VS Code\nGitHub Account (free)\nSupabase Account (free tier)\nStreamlit Community Cloud Account (free)\nUniversity Google Account (for Google Sheets API)\nAccess to course materials (provided)\n\n\n\n\nView Course Calendar → to see the weekly schedule and materials."
   },
   {
     "objectID": "syllabus.html#course-information",
@@ -18,7 +18,14 @@
     "href": "syllabus.html#course-description",
     "title": "Course Syllabus",
     "section": "",
-    "text": "This course provides hands-on experience with applied data analysis techniques. Students will work with real-world data using PostgreSQL databases, create interactive dashboards with Streamlit, and implement predictive models using linear regression and K-Nearest Neighbors (KNN). The course is structured around three major projects."
+    "text": "This course provides hands-on experience with applied data analysis techniques. Students will work with real-world data using PostgreSQL databases, create interactive dashboards with Streamlit, and implement predictive models using linear regression and K-Nearest Neighbors (KNN). The course is structured around three major projects that build professional data science skills."
+  },
+  {
+    "objectID": "syllabus.html#three-major-projects",
+    "href": "syllabus.html#three-major-projects",
+    "title": "Course Syllabus",
+    "section": "",
+    "text": "Design and implement a data collection system for campus waste audits. Work with facilities staff to define sustainability metrics, create both Google Sheets and PostgreSQL solutions, and deliver a professional report with quantitative recommendations.\n\n\n\nBuild a deployable Streamlit dashboard for student transportation data. Practice data cleaning and privacy protection, create interactive visualizations, and deploy to Streamlit Community Cloud with comprehensive documentation.\n\n\n\nImplement machine learning models for biomass prediction using linear regression and kNN. Work with research scientists to select evaluation metrics, perform feature engineering, and quantify prediction uncertainty with reproducible documentation."
   },
   {
     "objectID": "syllabus.html#learning-objectives",
@@ -39,7 +46,7 @@
     "href": "syllabus.html#required-materials",
     "title": "Course Syllabus",
     "section": "",
-    "text": "Access to VS Code with Streamlit and Python 3.8+ installed (Anaconda recommended)\nGithub Account (free)\nSupabase Account (free)\nStreamlit Community Cloud Account (free)\nAccess to course materials (provided)"
+    "text": "Python 3.8+ with VS Code\nGitHub Account (free)\nSupabase Account (free tier)\nStreamlit Community Cloud Account (free)\nUniversity Google Account (for Google Sheets API)\nAccess to course materials (provided)"
   },
   {
     "objectID": "syllabus.html#quick-links",
@@ -739,7 +746,7 @@
     "href": "index.html",
     "title": "DATA 311 - Applied Data Analysis",
     "section": "",
-    "text": "Welcome to DATA 311: Applied Data Analysis! In this course, you’ll build on your previous experience with database design, data visualization, and predictive modeling to tackle three problems.\n\n\n\nCourse Calendar - Weekly schedule and course materials\nCourse Syllabus - Detailed course information and policies\nLearning Outcomes - What you’ll learn in this course\n\n\n\n\nCourse: DATA 311 - Applied Data Analysis\nTerm: Fall 2025\nCredits: 4 units\n\n\n\nInstructor: Dr. Rosanna Overholser\nOffice: BSS 334\nEmail: rho3 at humboldt.edu\nOffice Hours: See Canvas for times\n\n\n\nThis course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Data Storage project (15%)\nProject 2: Data Visualization project (15%)\nProject 3: Prediction project (15%)\n\n\n\n\n\nStepping Stones: formative assessments, tested weekly in class (45%)\nLab Work: Skill-building exercises (10%)"
+    "text": "Welcome to DATA 311: Applied Data Analysis! In this course, you’ll build on your previous experience with database design, data visualization, and predictive modeling to tackle three problems.\n\n\n\nCourse Calendar - Weekly schedule and course materials\nCourse Syllabus - Detailed course information and policies\nLearning Outcomes - What you’ll learn in this course\n\n\n\n\nCourse: DATA 311 - Applied Data Analysis\nTerm: Fall 2025\nCredits: 4 units\n\n\n\n\n\nDesign and implement a data collection system for campus waste audits. Work with facilities staff to define sustainability metrics, create both Google Sheets and PostgreSQL solutions, and deliver a professional report with quantitative recommendations.\n\n\n\nBuild a deployable Streamlit dashboard for student transportation data. Practice data cleaning and privacy protection, create interactive visualizations, and deploy to Streamlit Community Cloud with comprehensive documentation.\n\n\n\nImplement machine learning models for biomass prediction using linear regression and kNN. Work with research scientists to select evaluation metrics, perform feature engineering, and quantify prediction uncertainty with reproducible documentation.\n\n\n\n\nInstructor: Dr. Rosanna Overholser\nOffice: BSS 334\nEmail: rho3 at humboldt.edu\nOffice Hours: See Canvas for times\n\n\n\nThis course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Database Design & Stakeholder Communication (15%)\nProject 2: Interactive Dashboard Development (15%)\nProject 3: Predictive Modeling & Uncertainty (15%)\n\n\n\n\n\nStepping Stones: formative assessments, tested weekly in class (45%)\nLab Work: Skill-building exercises (10%)"
   },
   {
     "objectID": "index.html#quick-start",
@@ -756,6 +763,13 @@
     "text": "Course: DATA 311 - Applied Data Analysis\nTerm: Fall 2025\nCredits: 4 units"
   },
   {
+    "objectID": "index.html#three-major-projects",
+    "href": "index.html#three-major-projects",
+    "title": "DATA 311 - Applied Data Analysis",
+    "section": "",
+    "text": "Design and implement a data collection system for campus waste audits. Work with facilities staff to define sustainability metrics, create both Google Sheets and PostgreSQL solutions, and deliver a professional report with quantitative recommendations.\n\n\n\nBuild a deployable Streamlit dashboard for student transportation data. Practice data cleaning and privacy protection, create interactive visualizations, and deploy to Streamlit Community Cloud with comprehensive documentation.\n\n\n\nImplement machine learning models for biomass prediction using linear regression and kNN. Work with research scientists to select evaluation metrics, perform feature engineering, and quantify prediction uncertainty with reproducible documentation."
+  },
+  {
     "objectID": "index.html#instructor-information",
     "href": "index.html#instructor-information",
     "title": "DATA 311 - Applied Data Analysis",
@@ -767,6 +781,6 @@
     "href": "index.html#course-grades",
     "title": "DATA 311 - Applied Data Analysis",
     "section": "",
-    "text": "This course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Data Storage project (15%)\nProject 2: Data Visualization project (15%)\nProject 3: Prediction project (15%)\n\n\n\n\n\nStepping Stones: formative assessments, tested weekly in class (45%)\nLab Work: Skill-building exercises (10%)"
+    "text": "This course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Database Design & Stakeholder Communication (15%)\nProject 2: Interactive Dashboard Development (15%)\nProject 3: Predictive Modeling & Uncertainty (15%)\n\n\n\n\n\nStepping Stones: formative assessments, tested weekly in class (45%)\nLab Work: Skill-building exercises (10%)"
   }
 ]
