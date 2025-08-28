@@ -1,264 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "DATA 311 - Applied Data Analysis",
-    "section": "",
-    "text": "Welcome to DATA 311: Applied Data Analysis! In this course, you’ll build on your previous experience with database design, data visualization, and predictive modeling to tackle three problems.\n\n\n\nCourse Calendar - Weekly schedule and course materials\nCourse Syllabus - Detailed course information and policies\nLearning Outcomes - What you’ll learn in this course\n\n\n\n\nCourse: DATA 311 - Applied Data Analysis\nTerm: Fall 2025\nCredits: 4 units\n\n\n\n\n\nDesign and implement a data collection system for campus waste audits. Work with facilities staff to define sustainability metrics, create both Google Sheets and PostgreSQL solutions, and deliver a professional report with quantitative recommendations.\n\n\n\nBuild a deployable Streamlit dashboard for student transportation data. Practice data cleaning and privacy protection, create interactive visualizations, and deploy to Streamlit Community Cloud with comprehensive documentation.\n\n\n\nImplement machine learning models for biomass prediction using linear regression and kNN. Work with research scientists to select evaluation metrics, perform feature engineering, and quantify prediction uncertainty with reproducible documentation.\n\n\n\n\nInstructor: Dr. Rosanna Overholser\nOffice: BSS 334\nEmail: rho3 at humboldt.edu\nOffice Hours: See Canvas for times\n\n\n\nThis course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Database Design & Stakeholder Communication (15%)\nProject 2: Interactive Dashboard Development (15%)\nProject 3: Predictive Modeling & Uncertainty (15%)\n\n\n\n\n\nStepping Stones: formative assessments, tested weekly in class (45%)\nLab Work: Skill-building exercises (10%)"
-  },
-  {
-    "objectID": "index.html#quick-start",
-    "href": "index.html#quick-start",
-    "title": "DATA 311 - Applied Data Analysis",
-    "section": "",
-    "text": "Course Calendar - Weekly schedule and course materials\nCourse Syllabus - Detailed course information and policies\nLearning Outcomes - What you’ll learn in this course"
-  },
-  {
-    "objectID": "index.html#course-overview",
-    "href": "index.html#course-overview",
-    "title": "DATA 311 - Applied Data Analysis",
-    "section": "",
-    "text": "Course: DATA 311 - Applied Data Analysis\nTerm: Fall 2025\nCredits: 4 units"
-  },
-  {
-    "objectID": "index.html#three-major-projects",
-    "href": "index.html#three-major-projects",
-    "title": "DATA 311 - Applied Data Analysis",
-    "section": "",
-    "text": "Design and implement a data collection system for campus waste audits. Work with facilities staff to define sustainability metrics, create both Google Sheets and PostgreSQL solutions, and deliver a professional report with quantitative recommendations.\n\n\n\nBuild a deployable Streamlit dashboard for student transportation data. Practice data cleaning and privacy protection, create interactive visualizations, and deploy to Streamlit Community Cloud with comprehensive documentation.\n\n\n\nImplement machine learning models for biomass prediction using linear regression and kNN. Work with research scientists to select evaluation metrics, perform feature engineering, and quantify prediction uncertainty with reproducible documentation."
-  },
-  {
-    "objectID": "index.html#instructor-information",
-    "href": "index.html#instructor-information",
-    "title": "DATA 311 - Applied Data Analysis",
-    "section": "",
-    "text": "Instructor: Dr. Rosanna Overholser\nOffice: BSS 334\nEmail: rho3 at humboldt.edu\nOffice Hours: See Canvas for times"
-  },
-  {
-    "objectID": "index.html#course-grades",
-    "href": "index.html#course-grades",
-    "title": "DATA 311 - Applied Data Analysis",
-    "section": "",
-    "text": "This course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Database Design & Stakeholder Communication (15%)\nProject 2: Interactive Dashboard Development (15%)\nProject 3: Predictive Modeling & Uncertainty (15%)\n\n\n\n\n\nStepping Stones: formative assessments, tested weekly in class (45%)\nLab Work: Skill-building exercises (10%)"
-  },
-  {
-    "objectID": "readings/week-01/reading-template.html",
-    "href": "readings/week-01/reading-template.html",
-    "title": "[READING TITLE]",
-    "section": "",
-    "text": "[Provide a brief overview of what this reading covers and why it’s important for the course.]\n\n\n\nAfter completing this reading, you should be able to:\n\n[Objective 1]\n[Objective 2]\n[Objective 3]\n[Objective 4]\n\n\n\n\n[Content for section 1]\n\n\n[Content for subsection 1.1]\n# Example code if applicable\nimport pandas as pd\n\n# Your code here\n\n\n\n[Content for subsection 1.2]\n\n\n\n\n[Content for section 2]\n\n\n[Content for subsection 2.1]\n\n\n\n[Content for subsection 2.2]\n\n\n\n\n\n[Takeaway 1]\n[Takeaway 2]\n[Takeaway 3]\n[Takeaway 4]\n\n\n\n\n\n[Question 1]\n[Question 2]\n[Question 3]\n\n\n\n\n\nResource 1\nResource 2\nResource 3\n\n\n\n\n[Include any references or citations used in this reading]"
-  },
-  {
-    "objectID": "readings/week-01/reading-template.html#overview",
-    "href": "readings/week-01/reading-template.html#overview",
-    "title": "[READING TITLE]",
-    "section": "",
-    "text": "[Provide a brief overview of what this reading covers and why it’s important for the course.]"
-  },
-  {
-    "objectID": "readings/week-01/reading-template.html#learning-objectives",
-    "href": "readings/week-01/reading-template.html#learning-objectives",
-    "title": "[READING TITLE]",
-    "section": "",
-    "text": "After completing this reading, you should be able to:\n\n[Objective 1]\n[Objective 2]\n[Objective 3]\n[Objective 4]"
-  },
-  {
-    "objectID": "readings/week-01/reading-template.html#section-1-title",
-    "href": "readings/week-01/reading-template.html#section-1-title",
-    "title": "[READING TITLE]",
-    "section": "",
-    "text": "[Content for section 1]\n\n\n[Content for subsection 1.1]\n# Example code if applicable\nimport pandas as pd\n\n# Your code here\n\n\n\n[Content for subsection 1.2]"
-  },
-  {
-    "objectID": "readings/week-01/reading-template.html#section-2-title",
-    "href": "readings/week-01/reading-template.html#section-2-title",
-    "title": "[READING TITLE]",
-    "section": "",
-    "text": "[Content for section 2]\n\n\n[Content for subsection 2.1]\n\n\n\n[Content for subsection 2.2]"
-  },
-  {
-    "objectID": "readings/week-01/reading-template.html#key-takeaways",
-    "href": "readings/week-01/reading-template.html#key-takeaways",
-    "title": "[READING TITLE]",
-    "section": "",
-    "text": "[Takeaway 1]\n[Takeaway 2]\n[Takeaway 3]\n[Takeaway 4]"
-  },
-  {
-    "objectID": "readings/week-01/reading-template.html#practice-questions",
-    "href": "readings/week-01/reading-template.html#practice-questions",
-    "title": "[READING TITLE]",
-    "section": "",
-    "text": "[Question 1]\n[Question 2]\n[Question 3]"
-  },
-  {
-    "objectID": "readings/week-01/reading-template.html#additional-resources",
-    "href": "readings/week-01/reading-template.html#additional-resources",
-    "title": "[READING TITLE]",
-    "section": "",
-    "text": "Resource 1\nResource 2\nResource 3"
-  },
-  {
-    "objectID": "readings/week-01/reading-template.html#references",
-    "href": "readings/week-01/reading-template.html#references",
-    "title": "[READING TITLE]",
-    "section": "",
-    "text": "[Include any references or citations used in this reading]"
-  },
-  {
-    "objectID": "stepping-stones/template.html",
-    "href": "stepping-stones/template.html",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "Duration: [X] minutes\nType: [Quiz/Demo/Discussion/Exercise]\nLearning Objectives: [List specific objectives for this activity]\n\n\n\n[Clear, step-by-step instructions for the activity]\n\n\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n\n\n\n\n[Reflection question 1]\n[Reflection question 2]\n[Reflection question 3]\n\n\n\n\n\n\n\n[Instructions for applying concepts from the activity]\n\n\n\n\n[Instructions for how to submit or complete the activity]\n\n\n\n\nResource 1\nResource 2\nResource 3"
-  },
-  {
-    "objectID": "stepping-stones/template.html#activity-overview",
-    "href": "stepping-stones/template.html#activity-overview",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "Duration: [X] minutes\nType: [Quiz/Demo/Discussion/Exercise]\nLearning Objectives: [List specific objectives for this activity]"
-  },
-  {
-    "objectID": "stepping-stones/template.html#instructions",
-    "href": "stepping-stones/template.html#instructions",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "[Clear, step-by-step instructions for the activity]"
-  },
-  {
-    "objectID": "stepping-stones/template.html#section-1-activity-content",
-    "href": "stepping-stones/template.html#section-1-activity-content",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]"
-  },
-  {
-    "objectID": "stepping-stones/template.html#section-2-reflection",
-    "href": "stepping-stones/template.html#section-2-reflection",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "[Reflection question 1]\n[Reflection question 2]\n[Reflection question 3]"
-  },
-  {
-    "objectID": "stepping-stones/template.html#section-3-application",
-    "href": "stepping-stones/template.html#section-3-application",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "[Instructions for applying concepts from the activity]"
-  },
-  {
-    "objectID": "stepping-stones/template.html#submission",
-    "href": "stepping-stones/template.html#submission",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "[Instructions for how to submit or complete the activity]"
-  },
-  {
-    "objectID": "stepping-stones/template.html#resources",
-    "href": "stepping-stones/template.html#resources",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "Resource 1\nResource 2\nResource 3"
-  },
-  {
-    "objectID": "stepping-stones/week-01/friday-quiz.html",
-    "href": "stepping-stones/week-01/friday-quiz.html",
-    "title": "Week 1 Friday Quiz",
-    "section": "",
-    "text": "Question: What are the 9 steps in a professional data science project?\nInstructions: List all 9 steps in order. Be as specific as possible.\n\n\n\n\nPlease write your answer below:\nThe 9 steps in a professional data science project are:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis quiz is based on the content covered in Monday’s lecture about professional data science practices.\nNote: This quiz will be administered in class on Friday, August 29th."
-  },
-  {
-    "objectID": "stepping-stones/week-01/friday-quiz.html#professional-data-science-project-steps",
-    "href": "stepping-stones/week-01/friday-quiz.html#professional-data-science-project-steps",
-    "title": "Week 1 Friday Quiz",
-    "section": "",
-    "text": "Question: What are the 9 steps in a professional data science project?\nInstructions: List all 9 steps in order. Be as specific as possible."
-  },
-  {
-    "objectID": "stepping-stones/week-01/friday-quiz.html#answer-space",
-    "href": "stepping-stones/week-01/friday-quiz.html#answer-space",
-    "title": "Week 1 Friday Quiz",
-    "section": "",
-    "text": "Please write your answer below:\nThe 9 steps in a professional data science project are:"
-  },
-  {
-    "objectID": "stepping-stones/week-01/friday-quiz.html#reference",
-    "href": "stepping-stones/week-01/friday-quiz.html#reference",
-    "title": "Week 1 Friday Quiz",
-    "section": "",
-    "text": "This quiz is based on the content covered in Monday’s lecture about professional data science practices.\nNote: This quiz will be administered in class on Friday, August 29th."
-  },
-  {
-    "objectID": "learning-outcomes/daily-outcomes/template.html",
-    "href": "learning-outcomes/daily-outcomes/template.html",
-    "title": "[DAY], Week [X] Learning Outcomes",
-    "section": "",
-    "text": "Links to Course Outcomes: CO1.1, CO2.1, CO3.1 - CO1.1: [Primary outcome 1: Essential for this day] - CO2.1: [Primary outcome 2: Another essential outcome] - CO3.1: [Primary outcome 3: Third essential outcome]\n\n\n\nLinks to Course Outcomes: TS1.1, TS2.1 - TS1.1: [Secondary outcome 1: Nice to have] - TS2.1: [Secondary outcome 2: Another nice to have]\n\n\n\nLinks to Course Outcomes: PS1.1, PS2.1 - PS1.1: [Stretch outcome 1: If we’re ahead of schedule] - PS2.1: [Stretch outcome 2: Another stretch goal]\n\n\n\n\n[What students should know coming in from previous class]\n[Previous class outcomes that are needed for today]\n[Required readings or preparation]\n\n\n\n\n\nStudents can [specific measurable action 1]\nStudents can [specific measurable action 2]\nStudents can [specific measurable action 3]\n\n\n\n\n\n[Topic 1]: [X] minutes\n[Topic 2]: [X] minutes\n[Topic 3]: [X] minutes\nQ&A/Review: [X] minutes\nTotal: [X] minutes\n\n\n\n\n\n[Lecture slides]\n[Code examples]\n[Handouts]\n[Software/tools]\n\n\n\n\n\n\n\n[Space for positive feedback]\n\n\n\n\n\n[Space for improvements]\n\n\n\n\n\n[Content that didn’t get covered and needs to be moved to next class]\n\n\n\n\n\n[Too fast/slow, timing adjustments needed]\n\n\n\n\n\n\nLecture: [lectures/week-X/day-[topic].qmd]\nReading: [readings/week-X/[reading-name].qmd]\nStepping Stone: [stepping-stones/week-X/day-[activity].qmd]\nLab: [labs/week-X/[lab-name].qmd]"
-  },
-  {
-    "objectID": "learning-outcomes/daily-outcomes/template.html#primary-outcomes-must-cover",
-    "href": "learning-outcomes/daily-outcomes/template.html#primary-outcomes-must-cover",
-    "title": "[DAY], Week [X] Learning Outcomes",
-    "section": "",
-    "text": "Links to Course Outcomes: CO1.1, CO2.1, CO3.1 - CO1.1: [Primary outcome 1: Essential for this day] - CO2.1: [Primary outcome 2: Another essential outcome] - CO3.1: [Primary outcome 3: Third essential outcome]"
-  },
-  {
-    "objectID": "learning-outcomes/daily-outcomes/template.html#secondary-outcomes-if-time-permits",
-    "href": "learning-outcomes/daily-outcomes/template.html#secondary-outcomes-if-time-permits",
-    "title": "[DAY], Week [X] Learning Outcomes",
-    "section": "",
-    "text": "Links to Course Outcomes: TS1.1, TS2.1 - TS1.1: [Secondary outcome 1: Nice to have] - TS2.1: [Secondary outcome 2: Another nice to have]"
-  },
-  {
-    "objectID": "learning-outcomes/daily-outcomes/template.html#stretch-outcomes-future-classes",
-    "href": "learning-outcomes/daily-outcomes/template.html#stretch-outcomes-future-classes",
-    "title": "[DAY], Week [X] Learning Outcomes",
-    "section": "",
-    "text": "Links to Course Outcomes: PS1.1, PS2.1 - PS1.1: [Stretch outcome 1: If we’re ahead of schedule] - PS2.1: [Stretch outcome 2: Another stretch goal]"
-  },
-  {
-    "objectID": "learning-outcomes/daily-outcomes/template.html#prerequisites",
-    "href": "learning-outcomes/daily-outcomes/template.html#prerequisites",
-    "title": "[DAY], Week [X] Learning Outcomes",
-    "section": "",
-    "text": "[What students should know coming in from previous class]\n[Previous class outcomes that are needed for today]\n[Required readings or preparation]"
-  },
-  {
-    "objectID": "learning-outcomes/daily-outcomes/template.html#assessment-checkpoints",
-    "href": "learning-outcomes/daily-outcomes/template.html#assessment-checkpoints",
-    "title": "[DAY], Week [X] Learning Outcomes",
-    "section": "",
-    "text": "Students can [specific measurable action 1]\nStudents can [specific measurable action 2]\nStudents can [specific measurable action 3]"
-  },
-  {
-    "objectID": "learning-outcomes/daily-outcomes/template.html#time-allocation-estimated",
-    "href": "learning-outcomes/daily-outcomes/template.html#time-allocation-estimated",
-    "title": "[DAY], Week [X] Learning Outcomes",
-    "section": "",
-    "text": "[Topic 1]: [X] minutes\n[Topic 2]: [X] minutes\n[Topic 3]: [X] minutes\nQ&A/Review: [X] minutes\nTotal: [X] minutes"
-  },
-  {
-    "objectID": "learning-outcomes/daily-outcomes/template.html#materials-needed",
-    "href": "learning-outcomes/daily-outcomes/template.html#materials-needed",
-    "title": "[DAY], Week [X] Learning Outcomes",
-    "section": "",
-    "text": "[Lecture slides]\n[Code examples]\n[Handouts]\n[Software/tools]"
-  },
-  {
-    "objectID": "learning-outcomes/daily-outcomes/template.html#notes-for-next-time",
-    "href": "learning-outcomes/daily-outcomes/template.html#notes-for-next-time",
-    "title": "[DAY], Week [X] Learning Outcomes",
-    "section": "",
-    "text": "[Space for positive feedback]\n\n\n\n\n\n[Space for improvements]\n\n\n\n\n\n[Content that didn’t get covered and needs to be moved to next class]\n\n\n\n\n\n[Too fast/slow, timing adjustments needed]"
-  },
-  {
-    "objectID": "learning-outcomes/daily-outcomes/template.html#integration-with-other-materials",
-    "href": "learning-outcomes/daily-outcomes/template.html#integration-with-other-materials",
-    "title": "[DAY], Week [X] Learning Outcomes",
-    "section": "",
-    "text": "Lecture: [lectures/week-X/day-[topic].qmd]\nReading: [readings/week-X/[reading-name].qmd]\nStepping Stone: [stepping-stones/week-X/day-[activity].qmd]\nLab: [labs/week-X/[lab-name].qmd]"
-  },
-  {
     "objectID": "labs/template.html",
     "href": "labs/template.html",
     "title": "[LAB TITLE]",
@@ -322,67 +63,67 @@
     "text": "Component\nPoints\nCriteria\n\n\n\n\n[Component 1]\n[X]\n[Criteria]\n\n\n[Component 2]\n[X]\n[Criteria]\n\n\n[Component 3]\n[X]\n[Criteria]\n\n\nTotal\n[X]"
   },
   {
-    "objectID": "labs/week-01/lab-template.html",
-    "href": "labs/week-01/lab-template.html",
-    "title": "[LAB TITLE]",
+    "objectID": "readings/week-01/reading-template.html",
+    "href": "readings/week-01/reading-template.html",
+    "title": "[READING TITLE]",
     "section": "",
-    "text": "Duration: [X] hours\nPrerequisites: [List any prerequisites]\nLearning Objectives: [List specific objectives for this lab]\n\n\n\n\n\n\n[Software 1]\n[Software 2]\n[Software 3]\n\n\n\n\n# Setup commands\npip install [package1] [package2]\n\n\n\n\n\n\nObjective: [What students will accomplish]\nInstructions:\n\n[Step 1]\n[Step 2]\n[Step 3]\n\nCode Template:\n# Your code here\nimport pandas as pd\n\n# Exercise 1 code\nExpected Output:\n[Describe what students should see]\n\n\n\nObjective: [What students will accomplish]\nInstructions:\n\n[Step 1]\n[Step 2]\n[Step 3]\n\nCode Template:\n# Your code here\nExpected Output:\n[Describe what students should see]\n\n\n\n\n\n\n[Description of challenge problem]\nRequirements: - [Requirement 1] - [Requirement 2] - [Requirement 3]\n\n\n\n\n\n\n\n[File 1] - [Description]\n[File 2] - [Description]\n[File 3] - [Description]\n\n\n\n\n[How to submit the lab]\n\n\n\n\n\n\nIssue 1: [Description] - Solution: [Solution]\nIssue 2: [Description] - Solution: [Solution]\n\n\n\n\n\nResource 1\nResource 2\nResource 3\n\n\n\n\n\n\n\nComponent\nPoints\nCriteria\n\n\n\n\n[Component 1]\n[X]\n[Criteria]\n\n\n[Component 2]\n[X]\n[Criteria]\n\n\n[Component 3]\n[X]\n[Criteria]\n\n\nTotal\n[X]"
+    "text": "[Provide a brief overview of what this reading covers and why it’s important for the course.]\n\n\n\nAfter completing this reading, you should be able to:\n\n[Objective 1]\n[Objective 2]\n[Objective 3]\n[Objective 4]\n\n\n\n\n[Content for section 1]\n\n\n[Content for subsection 1.1]\n# Example code if applicable\nimport pandas as pd\n\n# Your code here\n\n\n\n[Content for subsection 1.2]\n\n\n\n\n[Content for section 2]\n\n\n[Content for subsection 2.1]\n\n\n\n[Content for subsection 2.2]\n\n\n\n\n\n[Takeaway 1]\n[Takeaway 2]\n[Takeaway 3]\n[Takeaway 4]\n\n\n\n\n\n[Question 1]\n[Question 2]\n[Question 3]\n\n\n\n\n\nResource 1\nResource 2\nResource 3\n\n\n\n\n[Include any references or citations used in this reading]"
   },
   {
-    "objectID": "labs/week-01/lab-template.html#lab-overview",
-    "href": "labs/week-01/lab-template.html#lab-overview",
-    "title": "[LAB TITLE]",
+    "objectID": "readings/week-01/reading-template.html#overview",
+    "href": "readings/week-01/reading-template.html#overview",
+    "title": "[READING TITLE]",
     "section": "",
-    "text": "Duration: [X] hours\nPrerequisites: [List any prerequisites]\nLearning Objectives: [List specific objectives for this lab]"
+    "text": "[Provide a brief overview of what this reading covers and why it’s important for the course.]"
   },
   {
-    "objectID": "labs/week-01/lab-template.html#setup-instructions",
-    "href": "labs/week-01/lab-template.html#setup-instructions",
-    "title": "[LAB TITLE]",
+    "objectID": "readings/week-01/reading-template.html#learning-objectives",
+    "href": "readings/week-01/reading-template.html#learning-objectives",
+    "title": "[READING TITLE]",
     "section": "",
-    "text": "[Software 1]\n[Software 2]\n[Software 3]\n\n\n\n\n# Setup commands\npip install [package1] [package2]"
+    "text": "After completing this reading, you should be able to:\n\n[Objective 1]\n[Objective 2]\n[Objective 3]\n[Objective 4]"
   },
   {
-    "objectID": "labs/week-01/lab-template.html#section-1-lab-exercises",
-    "href": "labs/week-01/lab-template.html#section-1-lab-exercises",
-    "title": "[LAB TITLE]",
+    "objectID": "readings/week-01/reading-template.html#section-1-title",
+    "href": "readings/week-01/reading-template.html#section-1-title",
+    "title": "[READING TITLE]",
     "section": "",
-    "text": "Objective: [What students will accomplish]\nInstructions:\n\n[Step 1]\n[Step 2]\n[Step 3]\n\nCode Template:\n# Your code here\nimport pandas as pd\n\n# Exercise 1 code\nExpected Output:\n[Describe what students should see]\n\n\n\nObjective: [What students will accomplish]\nInstructions:\n\n[Step 1]\n[Step 2]\n[Step 3]\n\nCode Template:\n# Your code here\nExpected Output:\n[Describe what students should see]"
+    "text": "[Content for section 1]\n\n\n[Content for subsection 1.1]\n# Example code if applicable\nimport pandas as pd\n\n# Your code here\n\n\n\n[Content for subsection 1.2]"
   },
   {
-    "objectID": "labs/week-01/lab-template.html#section-2-challenge-problems",
-    "href": "labs/week-01/lab-template.html#section-2-challenge-problems",
-    "title": "[LAB TITLE]",
+    "objectID": "readings/week-01/reading-template.html#section-2-title",
+    "href": "readings/week-01/reading-template.html#section-2-title",
+    "title": "[READING TITLE]",
     "section": "",
-    "text": "[Description of challenge problem]\nRequirements: - [Requirement 1] - [Requirement 2] - [Requirement 3]"
+    "text": "[Content for section 2]\n\n\n[Content for subsection 2.1]\n\n\n\n[Content for subsection 2.2]"
   },
   {
-    "objectID": "labs/week-01/lab-template.html#section-3-submission",
-    "href": "labs/week-01/lab-template.html#section-3-submission",
-    "title": "[LAB TITLE]",
+    "objectID": "readings/week-01/reading-template.html#key-takeaways",
+    "href": "readings/week-01/reading-template.html#key-takeaways",
+    "title": "[READING TITLE]",
     "section": "",
-    "text": "[File 1] - [Description]\n[File 2] - [Description]\n[File 3] - [Description]\n\n\n\n\n[How to submit the lab]"
+    "text": "[Takeaway 1]\n[Takeaway 2]\n[Takeaway 3]\n[Takeaway 4]"
   },
   {
-    "objectID": "labs/week-01/lab-template.html#troubleshooting",
-    "href": "labs/week-01/lab-template.html#troubleshooting",
-    "title": "[LAB TITLE]",
+    "objectID": "readings/week-01/reading-template.html#practice-questions",
+    "href": "readings/week-01/reading-template.html#practice-questions",
+    "title": "[READING TITLE]",
     "section": "",
-    "text": "Issue 1: [Description] - Solution: [Solution]\nIssue 2: [Description] - Solution: [Solution]"
+    "text": "[Question 1]\n[Question 2]\n[Question 3]"
   },
   {
-    "objectID": "labs/week-01/lab-template.html#resources",
-    "href": "labs/week-01/lab-template.html#resources",
-    "title": "[LAB TITLE]",
+    "objectID": "readings/week-01/reading-template.html#additional-resources",
+    "href": "readings/week-01/reading-template.html#additional-resources",
+    "title": "[READING TITLE]",
     "section": "",
     "text": "Resource 1\nResource 2\nResource 3"
   },
   {
-    "objectID": "labs/week-01/lab-template.html#grading-rubric",
-    "href": "labs/week-01/lab-template.html#grading-rubric",
-    "title": "[LAB TITLE]",
+    "objectID": "readings/week-01/reading-template.html#references",
+    "href": "readings/week-01/reading-template.html#references",
+    "title": "[READING TITLE]",
     "section": "",
-    "text": "Component\nPoints\nCriteria\n\n\n\n\n[Component 1]\n[X]\n[Criteria]\n\n\n[Component 2]\n[X]\n[Criteria]\n\n\n[Component 3]\n[X]\n[Criteria]\n\n\nTotal\n[X]"
+    "text": "[Include any references or citations used in this reading]"
   },
   {
     "objectID": "lectures/week-01/monday-lecture.html#applied-data-analysis",
@@ -455,74 +196,123 @@
     "text": "Syllabus\nCourse Syllabus\nYou can find the full course syllabus on the DATA 311 public website.\nQuestions? We’ll form teams in lab this week and start our first project on Wednesday!"
   },
   {
-    "objectID": "calendar.html",
-    "href": "calendar.html",
-    "title": "Course Calendar",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DATA 311 - Applied Data Analysis",
     "section": "",
-    "text": "Day\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nAug 25\nIntroduction & Professional Data Science\nLecture | Slides\n\n\nWednesday\nAug 27\nProject 1, GitHub\nLecture | Reading\n\n\nThursday\nAug 28\nLab: Team formation, Introduction to VS Code and GitHub\nLab\n\n\nFriday\nAug 29\nQuiz: Professional DS Project Steps\nQuiz | Question: What are Rosanna’s 9 steps in a professional DS project?\n\n\nWeekly\n-\nStepping Stone: Professional Data Science\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 2\nLabor Day - No Class\n-\n\n\nWednesday\nSep 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 5\nLab: Topic TBD\nLab\n\n\nFriday\nSep 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 9\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 11\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 12\nLab: Topic TBD\nLab\n\n\nFriday\nSep 13\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 16\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 18\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 19\nLab: Topic TBD\nLab\n\n\nFriday\nSep 20\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 23\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 25\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 26\nLab: Topic TBD\nLab\n\n\nFriday\nSep 27\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 30\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 2\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 3\nLab: Topic TBD\nLab\n\n\nFriday\nOct 4\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 7\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 9\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 10\nLab: Topic TBD\nLab\n\n\nFriday\nOct 11\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 14\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 16\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 17\nLab: Topic TBD\nLab\n\n\nFriday\nOct 18\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 21\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 23\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 24\nLab: Topic TBD\nLab\n\n\nFriday\nOct 25\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 28\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 30\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 31\nLab: Topic TBD\nLab\n\n\nFriday\nNov 1\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 4\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 6\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 7\nLab: Topic TBD\nLab\n\n\nFriday\nNov 8\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 11\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 13\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 14\nLab: Topic TBD\nLab\n\n\nFriday\nNov 15\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 18\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 20\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 21\nLab: Topic TBD\nLab\n\n\nFriday\nNov 22\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 25\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 27\nThanksgiving Break - No Class\n-\n\n\nThursday\nNov 28\nThanksgiving Break - No Lab\n-\n\n\nFriday\nNov 29\nThanksgiving Break - No Class\n-\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 2\nTopic TBD\nLecture | Reading\n\n\nWednesday\nDec 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nDec 5\nLab: Topic TBD\nLab\n\n\nFriday\nDec 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 15\nFinal Project Presentations\nFinal Exam Time: 3:00-4:50 PM in BSS 302\n\n\n\n\n\n\n\n\n\nLab Sessions: Thursdays 5:00-6:50 PM in BSS 315\nLecture Sessions: Monday, Wednesday, Friday 4:00-4:50 PM in BSS 302\nOffice Hours: Monday 2:00-3:50 PM and Wednesday 1:00-2:50 PM in BSS 334\nStepping Stones: Weekly formative assessments and activities\nProjects: Three major team projects throughout the semester"
+    "text": "Welcome to DATA 311: Applied Data Analysis! In this course, you’ll build on your previous experience with database design, data visualization, and predictive modeling to tackle three problems.\n\n\n\nCourse Calendar - Weekly schedule and course materials\nCourse Syllabus - Detailed course information and policies\nLearning Outcomes - What you’ll learn in this course\n\n\n\n\nCourse: DATA 311 - Applied Data Analysis\nTerm: Fall 2025\nCredits: 4 units\n\n\n\n\n\nDesign and implement a data collection system for campus waste audits. Work with facilities staff to define sustainability metrics, create both Google Sheets and PostgreSQL solutions, and deliver a professional report with quantitative recommendations.\n\n\n\nBuild a deployable Streamlit dashboard for student transportation data. Practice data cleaning and privacy protection, create interactive visualizations, and deploy to Streamlit Community Cloud with comprehensive documentation.\n\n\n\nImplement machine learning models for biomass prediction using linear regression and kNN. Work with research scientists to select evaluation metrics, perform feature engineering, and quantify prediction uncertainty with reproducible documentation.\n\n\n\n\nInstructor: Dr. Rosanna Overholser\nOffice: BSS 334\nEmail: rho3 at humboldt.edu\nOffice Hours: See Canvas for times\n\n\n\nThis course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Database Design & Stakeholder Communication (15%)\nProject 2: Interactive Dashboard Development (15%)\nProject 3: Predictive Modeling & Uncertainty (15%)\n\n\n\n\n\nStepping Stones: formative assessments, tested weekly in class (45%)\nLab Work: Skill-building exercises (10%)"
   },
   {
-    "objectID": "calendar.html#fall-2025-schedule",
-    "href": "calendar.html#fall-2025-schedule",
-    "title": "Course Calendar",
+    "objectID": "index.html#quick-start",
+    "href": "index.html#quick-start",
+    "title": "DATA 311 - Applied Data Analysis",
     "section": "",
-    "text": "Day\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nAug 25\nIntroduction & Professional Data Science\nLecture | Slides\n\n\nWednesday\nAug 27\nProject 1, GitHub\nLecture | Reading\n\n\nThursday\nAug 28\nLab: Team formation, Introduction to VS Code and GitHub\nLab\n\n\nFriday\nAug 29\nQuiz: Professional DS Project Steps\nQuiz | Question: What are Rosanna’s 9 steps in a professional DS project?\n\n\nWeekly\n-\nStepping Stone: Professional Data Science\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 2\nLabor Day - No Class\n-\n\n\nWednesday\nSep 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 5\nLab: Topic TBD\nLab\n\n\nFriday\nSep 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 9\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 11\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 12\nLab: Topic TBD\nLab\n\n\nFriday\nSep 13\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 16\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 18\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 19\nLab: Topic TBD\nLab\n\n\nFriday\nSep 20\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 23\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 25\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 26\nLab: Topic TBD\nLab\n\n\nFriday\nSep 27\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 30\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 2\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 3\nLab: Topic TBD\nLab\n\n\nFriday\nOct 4\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 7\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 9\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 10\nLab: Topic TBD\nLab\n\n\nFriday\nOct 11\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 14\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 16\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 17\nLab: Topic TBD\nLab\n\n\nFriday\nOct 18\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 21\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 23\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 24\nLab: Topic TBD\nLab\n\n\nFriday\nOct 25\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 28\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 30\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 31\nLab: Topic TBD\nLab\n\n\nFriday\nNov 1\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 4\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 6\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 7\nLab: Topic TBD\nLab\n\n\nFriday\nNov 8\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 11\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 13\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 14\nLab: Topic TBD\nLab\n\n\nFriday\nNov 15\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 18\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 20\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 21\nLab: Topic TBD\nLab\n\n\nFriday\nNov 22\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 25\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 27\nThanksgiving Break - No Class\n-\n\n\nThursday\nNov 28\nThanksgiving Break - No Lab\n-\n\n\nFriday\nNov 29\nThanksgiving Break - No Class\n-\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 2\nTopic TBD\nLecture | Reading\n\n\nWednesday\nDec 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nDec 5\nLab: Topic TBD\nLab\n\n\nFriday\nDec 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 15\nFinal Project Presentations\nFinal Exam Time: 3:00-4:50 PM in BSS 302"
+    "text": "Course Calendar - Weekly schedule and course materials\nCourse Syllabus - Detailed course information and policies\nLearning Outcomes - What you’ll learn in this course"
   },
   {
-    "objectID": "calendar.html#notes",
-    "href": "calendar.html#notes",
-    "title": "Course Calendar",
+    "objectID": "index.html#course-overview",
+    "href": "index.html#course-overview",
+    "title": "DATA 311 - Applied Data Analysis",
     "section": "",
-    "text": "Lab Sessions: Thursdays 5:00-6:50 PM in BSS 315\nLecture Sessions: Monday, Wednesday, Friday 4:00-4:50 PM in BSS 302\nOffice Hours: Monday 2:00-3:50 PM and Wednesday 1:00-2:50 PM in BSS 334\nStepping Stones: Weekly formative assessments and activities\nProjects: Three major team projects throughout the semester"
+    "text": "Course: DATA 311 - Applied Data Analysis\nTerm: Fall 2025\nCredits: 4 units"
   },
   {
-    "objectID": "lectures/week-01/monday-template.html#lecture-title",
-    "href": "lectures/week-01/monday-template.html#lecture-title",
-    "title": "[LECTURE TITLE]",
-    "section": "[LECTURE TITLE]",
-    "text": "[LECTURE TITLE]\n[COURSE CODE]: [COURSE TITLE]\n\n[Speaker notes for introduction]"
+    "objectID": "index.html#three-major-projects",
+    "href": "index.html#three-major-projects",
+    "title": "DATA 311 - Applied Data Analysis",
+    "section": "",
+    "text": "Design and implement a data collection system for campus waste audits. Work with facilities staff to define sustainability metrics, create both Google Sheets and PostgreSQL solutions, and deliver a professional report with quantitative recommendations.\n\n\n\nBuild a deployable Streamlit dashboard for student transportation data. Practice data cleaning and privacy protection, create interactive visualizations, and deploy to Streamlit Community Cloud with comprehensive documentation.\n\n\n\nImplement machine learning models for biomass prediction using linear regression and kNN. Work with research scientists to select evaluation metrics, perform feature engineering, and quantify prediction uncertainty with reproducible documentation."
   },
   {
-    "objectID": "lectures/week-01/monday-template.html#todays-learning-outcomes",
-    "href": "lectures/week-01/monday-template.html#todays-learning-outcomes",
-    "title": "[LECTURE TITLE]",
-    "section": "Today’s Learning Outcomes",
-    "text": "Today’s Learning Outcomes\nBy the end of today, you will be able to:\n\n[Learning outcome 1]\n[Learning outcome 2]\n[Learning outcome 3]\n[Learning outcome 4]\n\n\n[Speaker notes for learning outcomes]"
+    "objectID": "index.html#instructor-information",
+    "href": "index.html#instructor-information",
+    "title": "DATA 311 - Applied Data Analysis",
+    "section": "",
+    "text": "Instructor: Dr. Rosanna Overholser\nOffice: BSS 334\nEmail: rho3 at humboldt.edu\nOffice Hours: See Canvas for times"
   },
   {
-    "objectID": "lectures/week-01/monday-template.html#topic-1",
-    "href": "lectures/week-01/monday-template.html#topic-1",
-    "title": "[LECTURE TITLE]",
-    "section": "[TOPIC 1]",
-    "text": "[TOPIC 1]\nKey Concepts:\n\n[Concept 1]\n[Concept 2]\n[Concept 3]\n\nImportant Points:\n\n[Point 1]\n[Point 2]\n[Point 3]\n\n\n[Speaker notes for topic 1]"
+    "objectID": "index.html#course-grades",
+    "href": "index.html#course-grades",
+    "title": "DATA 311 - Applied Data Analysis",
+    "section": "",
+    "text": "This course is organized around three main projects and supporting activities:\n\n\n\nProject 1: Database Design & Stakeholder Communication (15%)\nProject 2: Interactive Dashboard Development (15%)\nProject 3: Predictive Modeling & Uncertainty (15%)\n\n\n\n\n\nStepping Stones: formative assessments, tested weekly in class (45%)\nLab Work: Skill-building exercises (10%)"
   },
   {
-    "objectID": "lectures/week-01/monday-template.html#topic-2",
-    "href": "lectures/week-01/monday-template.html#topic-2",
-    "title": "[LECTURE TITLE]",
-    "section": "[TOPIC 2]",
-    "text": "[TOPIC 2]\n# Example code block\nimport pandas as pd\nimport numpy as np\n\n# Your code here\nKey Takeaways: - [Takeaway 1] - [Takeaway 2] - [Takeaway 3]\n\n[Speaker notes for topic 2 with code explanation]"
+    "objectID": "stepping-stones/week-01/activity-template.html",
+    "href": "stepping-stones/week-01/activity-template.html",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "Duration: [X] minutes\nType: [Quiz/Demo/Discussion/Exercise]\nLearning Objectives: [List specific objectives for this activity]\n\n\n\n[Clear, step-by-step instructions for the activity]\n\n\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n\n\n\n\n[Reflection question 1]\n[Reflection question 2]\n[Reflection question 3]\n\n\n\n\n\n\n\n[Instructions for applying concepts from the activity]\n\n\n\n\n[Instructions for how to submit or complete the activity]\n\n\n\n\nResource 1\nResource 2\nResource 3"
   },
   {
-    "objectID": "lectures/week-01/monday-template.html#topic-3",
-    "href": "lectures/week-01/monday-template.html#topic-3",
-    "title": "[LECTURE TITLE]",
-    "section": "[TOPIC 3]",
-    "text": "[TOPIC 3]\n[SUBTOPIC 3.1]\n\n[Detail 1]\n[Detail 2]\n[Detail 3]\n\n[SUBTOPIC 3.2]\n\n[Detail 1]\n[Detail 2]\n[Detail 3]\n\n\n[Speaker notes for topic 3]"
+    "objectID": "stepping-stones/week-01/activity-template.html#activity-overview",
+    "href": "stepping-stones/week-01/activity-template.html#activity-overview",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "Duration: [X] minutes\nType: [Quiz/Demo/Discussion/Exercise]\nLearning Objectives: [List specific objectives for this activity]"
   },
   {
-    "objectID": "lectures/week-01/monday-template.html#summary",
-    "href": "lectures/week-01/monday-template.html#summary",
-    "title": "[LECTURE TITLE]",
-    "section": "Summary",
-    "text": "Summary\nWhat We Covered:\n\n[Summary point 1]\n[Summary point 2]\n[Summary point 3]\n\nNext Steps:\n\n[Next step 1]\n[Next step 2]\n[Next step 3]\n\n\n[Speaker notes for summary and next steps]"
+    "objectID": "stepping-stones/week-01/activity-template.html#instructions",
+    "href": "stepping-stones/week-01/activity-template.html#instructions",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "[Clear, step-by-step instructions for the activity]"
   },
   {
-    "objectID": "lectures/week-01/monday-template.html#questions",
-    "href": "lectures/week-01/monday-template.html#questions",
-    "title": "[LECTURE TITLE]",
-    "section": "Questions?",
-    "text": "Questions?\nOffice Hours: [Schedule]\nNext Class: [Next topic]\n\n[Speaker notes for Q&A session]"
+    "objectID": "stepping-stones/week-01/activity-template.html#section-1-activity-content",
+    "href": "stepping-stones/week-01/activity-template.html#section-1-activity-content",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]"
+  },
+  {
+    "objectID": "stepping-stones/week-01/activity-template.html#section-2-reflection",
+    "href": "stepping-stones/week-01/activity-template.html#section-2-reflection",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "[Reflection question 1]\n[Reflection question 2]\n[Reflection question 3]"
+  },
+  {
+    "objectID": "stepping-stones/week-01/activity-template.html#section-3-application",
+    "href": "stepping-stones/week-01/activity-template.html#section-3-application",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "[Instructions for applying concepts from the activity]"
+  },
+  {
+    "objectID": "stepping-stones/week-01/activity-template.html#submission",
+    "href": "stepping-stones/week-01/activity-template.html#submission",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "[Instructions for how to submit or complete the activity]"
+  },
+  {
+    "objectID": "stepping-stones/week-01/activity-template.html#resources",
+    "href": "stepping-stones/week-01/activity-template.html#resources",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "Resource 1\nResource 2\nResource 3"
+  },
+  {
+    "objectID": "learning-outcomes/course-level.html",
+    "href": "learning-outcomes/course-level.html",
+    "title": "Course-Level Learning Outcomes",
+    "section": "",
+    "text": "Outcome\nFull Text\nCoverage\n\n\n\n\nPLO 1\nStudents will demonstrate computational skills to extract different types and quantities of data from multiple sources and create visualizations and other data products for various audiences.\nProject 1 (data extraction), Project 2 (visualizations)\n\n\nPLO 2\nStudents will demonstrate statistical knowledge to build mathematical models and ensure the validity of data and its analysis.\nProject 3 (prediction models, uncertainty)\n\n\nPLO 4\nStudents will demonstrate contemporary computer-based and data-oriented analytical skills and ethical considerations to support a broad synthesis of knowledge including contributions from humanities, sciences and applied sciences, traditional ecological knowledge, and other foundational frameworks for understanding.\nProject 1 (responsible data use), Project 2 (data privacy)\n\n\nPLO 5\nStudents will communicate effectively with a diverse range of audiences.\nProject 1 (facilities report), Project 2 (student dashboard), Project 3 (presentation)\n\n\n\n\n\n\n\n\n\nOutcome\nFull Text\nCoverage\n\n\n\n\nCLO 1\nRead a scientific question or problem with a data set and devise an appropriate data analysis plan.\nProject 1, Project 2, Project 3\n\n\nCLO 2\nApply statistical and computational methods including descriptive and inferential statistics, decomposition and clustering to analyze data and to visualize trends and patterns in the data.\nProject 1, Project 2, Project 3\n\n\nCLO 3\nInterpret statistical and computational results in the context of the problem.\nProject 1, Project 2, Project 3\n\n\nCLO 4\nCommunicate in written and oral formats about each step of the data analysis process to a variety of audience levels.\nProject 1, Project 2, Project 3\n\n\nCLO 5\nLearn independently as well as collaboratively. Develop study techniques that include pre- and post-reading of class materials, be able to find background material independently and be able to critically analyze and implement solutions in a team setting.\nProject 2 (documentation, collaboration)\n\n\nCLO 6\nTranslate data analysis experience and knowledge from the course into professional capital such as project portfolio development or interview skills.\nProject 1 (professional report, GitHub documentation), Project 2 (deployable code, README files), Project 3 (model documentation, presentation materials)"
+  },
+  {
+    "objectID": "learning-outcomes/course-level.html#program-learning-outcomes-plos",
+    "href": "learning-outcomes/course-level.html#program-learning-outcomes-plos",
+    "title": "Course-Level Learning Outcomes",
+    "section": "",
+    "text": "Outcome\nFull Text\nCoverage\n\n\n\n\nPLO 1\nStudents will demonstrate computational skills to extract different types and quantities of data from multiple sources and create visualizations and other data products for various audiences.\nProject 1 (data extraction), Project 2 (visualizations)\n\n\nPLO 2\nStudents will demonstrate statistical knowledge to build mathematical models and ensure the validity of data and its analysis.\nProject 3 (prediction models, uncertainty)\n\n\nPLO 4\nStudents will demonstrate contemporary computer-based and data-oriented analytical skills and ethical considerations to support a broad synthesis of knowledge including contributions from humanities, sciences and applied sciences, traditional ecological knowledge, and other foundational frameworks for understanding.\nProject 1 (responsible data use), Project 2 (data privacy)\n\n\nPLO 5\nStudents will communicate effectively with a diverse range of audiences.\nProject 1 (facilities report), Project 2 (student dashboard), Project 3 (presentation)"
+  },
+  {
+    "objectID": "learning-outcomes/course-level.html#course-learning-outcomes-clos",
+    "href": "learning-outcomes/course-level.html#course-learning-outcomes-clos",
+    "title": "Course-Level Learning Outcomes",
+    "section": "",
+    "text": "Outcome\nFull Text\nCoverage\n\n\n\n\nCLO 1\nRead a scientific question or problem with a data set and devise an appropriate data analysis plan.\nProject 1, Project 2, Project 3\n\n\nCLO 2\nApply statistical and computational methods including descriptive and inferential statistics, decomposition and clustering to analyze data and to visualize trends and patterns in the data.\nProject 1, Project 2, Project 3\n\n\nCLO 3\nInterpret statistical and computational results in the context of the problem.\nProject 1, Project 2, Project 3\n\n\nCLO 4\nCommunicate in written and oral formats about each step of the data analysis process to a variety of audience levels.\nProject 1, Project 2, Project 3\n\n\nCLO 5\nLearn independently as well as collaboratively. Develop study techniques that include pre- and post-reading of class materials, be able to find background material independently and be able to critically analyze and implement solutions in a team setting.\nProject 2 (documentation, collaboration)\n\n\nCLO 6\nTranslate data analysis experience and knowledge from the course into professional capital such as project portfolio development or interview skills.\nProject 1 (professional report, GitHub documentation), Project 2 (deployable code, README files), Project 3 (model documentation, presentation materials)"
   },
   {
     "objectID": "learning-outcomes/daily-outcomes/week-01/monday-outcomes.html",
@@ -593,146 +383,6 @@
     "title": "Monday, Week 1 Learning Outcomes",
     "section": "",
     "text": "Lecture: [lectures/week-01/monday-intro.qmd]\nReading: [readings/week-01/course-overview.qmd]\nStepping Stone: [stepping-stones/week-01/monday-setup-quiz.qmd]\nLab: [labs/week-01/environment-setup.qmd]"
-  },
-  {
-    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html",
-    "href": "learning-outcomes/weekly-reviews/week-01-review.html",
-    "title": "",
-    "section": "",
-    "text": "Code"
-  },
-  {
-    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#what-actually-happened",
-    "href": "learning-outcomes/weekly-reviews/week-01-review.html#what-actually-happened",
-    "title": "",
-    "section": "What Actually Happened",
-    "text": "What Actually Happened\n\nMonday\n\nCovered: [List what was actually covered in class]\nSkipped: [List what was planned but not covered]\nAdded: [List any additional content that wasn’t planned]\nTime Issues: [Any timing problems or pacing issues]\nStudent Engagement: [How well students responded to the material]\n\n\n\nWednesday\n\nCovered: [List what was actually covered in class]\nSkipped: [List what was planned but not covered]\nAdded: [List any additional content that wasn’t planned]\nTime Issues: [Any timing problems or pacing issues]\nStudent Engagement: [How well students responded to the material]\n\n\n\nFriday\n\nCovered: [List what was actually covered in class]\nSkipped: [List what was planned but not covered]\nAdded: [List any additional content that wasn’t planned]\nTime Issues: [Any timing problems or pacing issues]\nStudent Engagement: [How well students responded to the material]"
-  },
-  {
-    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#learning-outcomes-assessment",
-    "href": "learning-outcomes/weekly-reviews/week-01-review.html#learning-outcomes-assessment",
-    "title": "",
-    "section": "Learning Outcomes Assessment",
-    "text": "Learning Outcomes Assessment\n\nSuccessfully Achieved\n\n[CO1.1]: [Evidence of achievement]\n[TS1.1]: [Evidence of achievement]\n[PS1.1]: [Evidence of achievement]\n\n\n\nPartially Achieved\n\n[CO2.1]: [What was covered vs. what was planned]\n[TS2.1]: [What was covered vs. what was planned]\n\n\n\nNot Achieved (Carry Forward)\n\n[CO3.1]: [Will be covered in Week 2]\n[PS2.1]: [Will be covered in Week 2]"
-  },
-  {
-    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#adjustments-for-next-week",
-    "href": "learning-outcomes/weekly-reviews/week-01-review.html#adjustments-for-next-week",
-    "title": "",
-    "section": "Adjustments for Next Week",
-    "text": "Adjustments for Next Week\n\nCarry-Forward Items\n\n[Item 1: What to cover next week from this week’s skipped content]\n[Item 2: Another carry-forward item]\n\n\n\nPacing Adjustments\n\n[Adjustment 1: How to adjust pacing for next week]\n[Adjustment 2: Another pacing adjustment]\n\n\n\nContent Prioritization\n\n[Priority 1: What’s most important for next week]\n[Priority 2: What can be reduced or expanded]"
-  },
-  {
-    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#student-feedback-observations",
-    "href": "learning-outcomes/weekly-reviews/week-01-review.html#student-feedback-observations",
-    "title": "",
-    "section": "Student Feedback & Observations",
-    "text": "Student Feedback & Observations\n\nWhat Students Struggled With\n\n[Challenge 1: Common student difficulties]\n[Challenge 2: Another common issue]\n\n\n\nWhat Students Excelled At\n\n[Strength 1: Areas where students performed well]\n[Strength 2: Another area of strength]\n\n\n\nQuestions & Concerns\n\n[Question 1: Common student questions]\n[Question 2: Another common question]"
-  },
-  {
-    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#technical-issues-solutions",
-    "href": "learning-outcomes/weekly-reviews/week-01-review.html#technical-issues-solutions",
-    "title": "",
-    "section": "Technical Issues & Solutions",
-    "text": "Technical Issues & Solutions\n\nSoftware/Environment Problems\n\n[Issue 1: Technical problems encountered]\n[Solution 1: How it was resolved]\n\n\n\nResource Access Issues\n\n[Issue 1: Problems with course materials or access]\n[Solution 1: How it was resolved]"
-  },
-  {
-    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#recommendations-for-future-weeks",
-    "href": "learning-outcomes/weekly-reviews/week-01-review.html#recommendations-for-future-weeks",
-    "title": "",
-    "section": "Recommendations for Future Weeks",
-    "text": "Recommendations for Future Weeks\n\nWeek 2 Adjustments\n\n[Adjustment 1: Specific changes for Week 2]\n[Adjustment 2: Another specific change]\n\n\n\nLong-term Considerations\n\n[Consideration 1: Things to keep in mind for the semester]\n[Consideration 2: Another long-term consideration]"
-  },
-  {
-    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#files-updated-this-week",
-    "href": "learning-outcomes/weekly-reviews/week-01-review.html#files-updated-this-week",
-    "title": "",
-    "section": "Files Updated This Week",
-    "text": "Files Updated This Week\n\n[learning-outcomes/daily-outcomes/week-01/monday-outcomes.md]\n[learning-outcomes/daily-outcomes/week-01/wednesday-outcomes.md]\n[learning-outcomes/daily-outcomes/week-01/friday-outcomes.md]\n[lectures/week-01/monday-intro.qmd]\n[lectures/week-01/wednesday-[topic].qmd]\n[lectures/week-01/friday-[topic].qmd]"
-  },
-  {
-    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#next-week-preview",
-    "href": "learning-outcomes/weekly-reviews/week-01-review.html#next-week-preview",
-    "title": "",
-    "section": "Next Week Preview",
-    "text": "Next Week Preview\n\nMonday Focus: [Main topic for next Monday]\nWednesday Focus: [Main topic for next Wednesday]\nFriday Focus: [Main topic for next Friday]\nKey Preparation: [What to prepare for next week]"
-  },
-  {
-    "objectID": "learning-outcomes/course-level.html",
-    "href": "learning-outcomes/course-level.html",
-    "title": "Course-Level Learning Outcomes",
-    "section": "",
-    "text": "Outcome\nFull Text\nCoverage\n\n\n\n\nPLO 1\nStudents will demonstrate computational skills to extract different types and quantities of data from multiple sources and create visualizations and other data products for various audiences.\nProject 1 (data extraction), Project 2 (visualizations)\n\n\nPLO 2\nStudents will demonstrate statistical knowledge to build mathematical models and ensure the validity of data and its analysis.\nProject 3 (prediction models, uncertainty)\n\n\nPLO 4\nStudents will demonstrate contemporary computer-based and data-oriented analytical skills and ethical considerations to support a broad synthesis of knowledge including contributions from humanities, sciences and applied sciences, traditional ecological knowledge, and other foundational frameworks for understanding.\nProject 1 (responsible data use), Project 2 (data privacy)\n\n\nPLO 5\nStudents will communicate effectively with a diverse range of audiences.\nProject 1 (facilities report), Project 2 (student dashboard), Project 3 (presentation)\n\n\n\n\n\n\n\n\n\nOutcome\nFull Text\nCoverage\n\n\n\n\nCLO 1\nRead a scientific question or problem with a data set and devise an appropriate data analysis plan.\nProject 1, Project 2, Project 3\n\n\nCLO 2\nApply statistical and computational methods including descriptive and inferential statistics, decomposition and clustering to analyze data and to visualize trends and patterns in the data.\nProject 1, Project 2, Project 3\n\n\nCLO 3\nInterpret statistical and computational results in the context of the problem.\nProject 1, Project 2, Project 3\n\n\nCLO 4\nCommunicate in written and oral formats about each step of the data analysis process to a variety of audience levels.\nProject 1, Project 2, Project 3\n\n\nCLO 5\nLearn independently as well as collaboratively. Develop study techniques that include pre- and post-reading of class materials, be able to find background material independently and be able to critically analyze and implement solutions in a team setting.\nProject 2 (documentation, collaboration)\n\n\nCLO 6\nTranslate data analysis experience and knowledge from the course into professional capital such as project portfolio development or interview skills.\nProject 1 (professional report, GitHub documentation), Project 2 (deployable code, README files), Project 3 (model documentation, presentation materials)"
-  },
-  {
-    "objectID": "learning-outcomes/course-level.html#program-learning-outcomes-plos",
-    "href": "learning-outcomes/course-level.html#program-learning-outcomes-plos",
-    "title": "Course-Level Learning Outcomes",
-    "section": "",
-    "text": "Outcome\nFull Text\nCoverage\n\n\n\n\nPLO 1\nStudents will demonstrate computational skills to extract different types and quantities of data from multiple sources and create visualizations and other data products for various audiences.\nProject 1 (data extraction), Project 2 (visualizations)\n\n\nPLO 2\nStudents will demonstrate statistical knowledge to build mathematical models and ensure the validity of data and its analysis.\nProject 3 (prediction models, uncertainty)\n\n\nPLO 4\nStudents will demonstrate contemporary computer-based and data-oriented analytical skills and ethical considerations to support a broad synthesis of knowledge including contributions from humanities, sciences and applied sciences, traditional ecological knowledge, and other foundational frameworks for understanding.\nProject 1 (responsible data use), Project 2 (data privacy)\n\n\nPLO 5\nStudents will communicate effectively with a diverse range of audiences.\nProject 1 (facilities report), Project 2 (student dashboard), Project 3 (presentation)"
-  },
-  {
-    "objectID": "learning-outcomes/course-level.html#course-learning-outcomes-clos",
-    "href": "learning-outcomes/course-level.html#course-learning-outcomes-clos",
-    "title": "Course-Level Learning Outcomes",
-    "section": "",
-    "text": "Outcome\nFull Text\nCoverage\n\n\n\n\nCLO 1\nRead a scientific question or problem with a data set and devise an appropriate data analysis plan.\nProject 1, Project 2, Project 3\n\n\nCLO 2\nApply statistical and computational methods including descriptive and inferential statistics, decomposition and clustering to analyze data and to visualize trends and patterns in the data.\nProject 1, Project 2, Project 3\n\n\nCLO 3\nInterpret statistical and computational results in the context of the problem.\nProject 1, Project 2, Project 3\n\n\nCLO 4\nCommunicate in written and oral formats about each step of the data analysis process to a variety of audience levels.\nProject 1, Project 2, Project 3\n\n\nCLO 5\nLearn independently as well as collaboratively. Develop study techniques that include pre- and post-reading of class materials, be able to find background material independently and be able to critically analyze and implement solutions in a team setting.\nProject 2 (documentation, collaboration)\n\n\nCLO 6\nTranslate data analysis experience and knowledge from the course into professional capital such as project portfolio development or interview skills.\nProject 1 (professional report, GitHub documentation), Project 2 (deployable code, README files), Project 3 (model documentation, presentation materials)"
-  },
-  {
-    "objectID": "stepping-stones/week-01/activity-template.html",
-    "href": "stepping-stones/week-01/activity-template.html",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "Duration: [X] minutes\nType: [Quiz/Demo/Discussion/Exercise]\nLearning Objectives: [List specific objectives for this activity]\n\n\n\n[Clear, step-by-step instructions for the activity]\n\n\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n\n\n\n\n[Reflection question 1]\n[Reflection question 2]\n[Reflection question 3]\n\n\n\n\n\n\n\n[Instructions for applying concepts from the activity]\n\n\n\n\n[Instructions for how to submit or complete the activity]\n\n\n\n\nResource 1\nResource 2\nResource 3"
-  },
-  {
-    "objectID": "stepping-stones/week-01/activity-template.html#activity-overview",
-    "href": "stepping-stones/week-01/activity-template.html#activity-overview",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "Duration: [X] minutes\nType: [Quiz/Demo/Discussion/Exercise]\nLearning Objectives: [List specific objectives for this activity]"
-  },
-  {
-    "objectID": "stepping-stones/week-01/activity-template.html#instructions",
-    "href": "stepping-stones/week-01/activity-template.html#instructions",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "[Clear, step-by-step instructions for the activity]"
-  },
-  {
-    "objectID": "stepping-stones/week-01/activity-template.html#section-1-activity-content",
-    "href": "stepping-stones/week-01/activity-template.html#section-1-activity-content",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]"
-  },
-  {
-    "objectID": "stepping-stones/week-01/activity-template.html#section-2-reflection",
-    "href": "stepping-stones/week-01/activity-template.html#section-2-reflection",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "[Reflection question 1]\n[Reflection question 2]\n[Reflection question 3]"
-  },
-  {
-    "objectID": "stepping-stones/week-01/activity-template.html#section-3-application",
-    "href": "stepping-stones/week-01/activity-template.html#section-3-application",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "[Instructions for applying concepts from the activity]"
-  },
-  {
-    "objectID": "stepping-stones/week-01/activity-template.html#submission",
-    "href": "stepping-stones/week-01/activity-template.html#submission",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "[Instructions for how to submit or complete the activity]"
-  },
-  {
-    "objectID": "stepping-stones/week-01/activity-template.html#resources",
-    "href": "stepping-stones/week-01/activity-template.html#resources",
-    "title": "[ACTIVITY TITLE]",
-    "section": "",
-    "text": "Resource 1\nResource 2\nResource 3"
   },
   {
     "objectID": "syllabus.html",
@@ -833,6 +483,293 @@
     "text": "(Note, students can find program learning outcomes on the program website, and institution learning outcomes here:\nhttps://academicprograms.humboldt.edu/content/baccalaureate-student-learning-outcomes) \n\n\n\nOutcome\nFull Text\nCoverage\n\n\n\n\nPLO 1\nStudents will demonstrate computational skills to extract different types and quantities of data from multiple sources and create visualizations and other data products for various audiences.\nProject 1 (data extraction), Project 2 (visualizations)\n\n\nPLO 2\nStudents will demonstrate statistical knowledge to build mathematical models and ensure the validity of data and its analysis.\nProject 3 (prediction models, uncertainty)\n\n\nPLO 4\nStudents will demonstrate contemporary computer-based and data-oriented analytical skills and ethical considerations to support a broad synthesis of knowledge including contributions from humanities, sciences and applied sciences, traditional ecological knowledge, and other foundational frameworks for understanding.\nProject 1 (responsible data use), Project 2 (data privacy)\n\n\nPLO 5\nStudents will communicate effectively with a diverse range of audiences.\nProject 1 (facilities report), Project 2 (student dashboard), Project 3 (presentation)\n\n\nCLO 1\nRead a scientific question or problem with a data set and devise an appropriate data analysis plan.\nProject 1, Project 2, Project 3\n\n\nCLO 2\nApply statistical and computational methods including descriptive and inferential statistics, decomposition and clustering to analyze data and to visualize trends and patterns in the data.\nProject 1, Project 2, Project 3\n\n\nCLO 3\nInterpret statistical and computational results in the context of the problem.\nProject 1, Project 2, Project 3\n\n\nCLO 4\nCommunicate in written and oral formats about each step of the data analysis process to a variety of audience levels.\nProject 1, Project 2, Project 3\n\n\nCLO 5\nLearn independently as well as collaboratively. Develop study techniques that include pre- and post-reading of class materials, be able to find background material independently and be able to critically analyze and implement solutions in a team setting.\nProject 2 (documentation, collaboration)\n\n\nCLO 6\nTranslate data analysis experience and knowledge from the course into professional capital such as project portfolio development or interview skills.\nProject 1 (professional report, GitHub documentation), Project 2 (deployable code, README files), Project 3 (model documentation, presentation materials)"
   },
   {
+    "objectID": "learning-outcomes/daily-outcomes/template.html",
+    "href": "learning-outcomes/daily-outcomes/template.html",
+    "title": "[DAY], Week [X] Learning Outcomes",
+    "section": "",
+    "text": "Links to Course Outcomes: CO1.1, CO2.1, CO3.1 - CO1.1: [Primary outcome 1: Essential for this day] - CO2.1: [Primary outcome 2: Another essential outcome] - CO3.1: [Primary outcome 3: Third essential outcome]\n\n\n\nLinks to Course Outcomes: TS1.1, TS2.1 - TS1.1: [Secondary outcome 1: Nice to have] - TS2.1: [Secondary outcome 2: Another nice to have]\n\n\n\nLinks to Course Outcomes: PS1.1, PS2.1 - PS1.1: [Stretch outcome 1: If we’re ahead of schedule] - PS2.1: [Stretch outcome 2: Another stretch goal]\n\n\n\n\n[What students should know coming in from previous class]\n[Previous class outcomes that are needed for today]\n[Required readings or preparation]\n\n\n\n\n\nStudents can [specific measurable action 1]\nStudents can [specific measurable action 2]\nStudents can [specific measurable action 3]\n\n\n\n\n\n[Topic 1]: [X] minutes\n[Topic 2]: [X] minutes\n[Topic 3]: [X] minutes\nQ&A/Review: [X] minutes\nTotal: [X] minutes\n\n\n\n\n\n[Lecture slides]\n[Code examples]\n[Handouts]\n[Software/tools]\n\n\n\n\n\n\n\n[Space for positive feedback]\n\n\n\n\n\n[Space for improvements]\n\n\n\n\n\n[Content that didn’t get covered and needs to be moved to next class]\n\n\n\n\n\n[Too fast/slow, timing adjustments needed]\n\n\n\n\n\n\nLecture: [lectures/week-X/day-[topic].qmd]\nReading: [readings/week-X/[reading-name].qmd]\nStepping Stone: [stepping-stones/week-X/day-[activity].qmd]\nLab: [labs/week-X/[lab-name].qmd]"
+  },
+  {
+    "objectID": "learning-outcomes/daily-outcomes/template.html#primary-outcomes-must-cover",
+    "href": "learning-outcomes/daily-outcomes/template.html#primary-outcomes-must-cover",
+    "title": "[DAY], Week [X] Learning Outcomes",
+    "section": "",
+    "text": "Links to Course Outcomes: CO1.1, CO2.1, CO3.1 - CO1.1: [Primary outcome 1: Essential for this day] - CO2.1: [Primary outcome 2: Another essential outcome] - CO3.1: [Primary outcome 3: Third essential outcome]"
+  },
+  {
+    "objectID": "learning-outcomes/daily-outcomes/template.html#secondary-outcomes-if-time-permits",
+    "href": "learning-outcomes/daily-outcomes/template.html#secondary-outcomes-if-time-permits",
+    "title": "[DAY], Week [X] Learning Outcomes",
+    "section": "",
+    "text": "Links to Course Outcomes: TS1.1, TS2.1 - TS1.1: [Secondary outcome 1: Nice to have] - TS2.1: [Secondary outcome 2: Another nice to have]"
+  },
+  {
+    "objectID": "learning-outcomes/daily-outcomes/template.html#stretch-outcomes-future-classes",
+    "href": "learning-outcomes/daily-outcomes/template.html#stretch-outcomes-future-classes",
+    "title": "[DAY], Week [X] Learning Outcomes",
+    "section": "",
+    "text": "Links to Course Outcomes: PS1.1, PS2.1 - PS1.1: [Stretch outcome 1: If we’re ahead of schedule] - PS2.1: [Stretch outcome 2: Another stretch goal]"
+  },
+  {
+    "objectID": "learning-outcomes/daily-outcomes/template.html#prerequisites",
+    "href": "learning-outcomes/daily-outcomes/template.html#prerequisites",
+    "title": "[DAY], Week [X] Learning Outcomes",
+    "section": "",
+    "text": "[What students should know coming in from previous class]\n[Previous class outcomes that are needed for today]\n[Required readings or preparation]"
+  },
+  {
+    "objectID": "learning-outcomes/daily-outcomes/template.html#assessment-checkpoints",
+    "href": "learning-outcomes/daily-outcomes/template.html#assessment-checkpoints",
+    "title": "[DAY], Week [X] Learning Outcomes",
+    "section": "",
+    "text": "Students can [specific measurable action 1]\nStudents can [specific measurable action 2]\nStudents can [specific measurable action 3]"
+  },
+  {
+    "objectID": "learning-outcomes/daily-outcomes/template.html#time-allocation-estimated",
+    "href": "learning-outcomes/daily-outcomes/template.html#time-allocation-estimated",
+    "title": "[DAY], Week [X] Learning Outcomes",
+    "section": "",
+    "text": "[Topic 1]: [X] minutes\n[Topic 2]: [X] minutes\n[Topic 3]: [X] minutes\nQ&A/Review: [X] minutes\nTotal: [X] minutes"
+  },
+  {
+    "objectID": "learning-outcomes/daily-outcomes/template.html#materials-needed",
+    "href": "learning-outcomes/daily-outcomes/template.html#materials-needed",
+    "title": "[DAY], Week [X] Learning Outcomes",
+    "section": "",
+    "text": "[Lecture slides]\n[Code examples]\n[Handouts]\n[Software/tools]"
+  },
+  {
+    "objectID": "learning-outcomes/daily-outcomes/template.html#notes-for-next-time",
+    "href": "learning-outcomes/daily-outcomes/template.html#notes-for-next-time",
+    "title": "[DAY], Week [X] Learning Outcomes",
+    "section": "",
+    "text": "[Space for positive feedback]\n\n\n\n\n\n[Space for improvements]\n\n\n\n\n\n[Content that didn’t get covered and needs to be moved to next class]\n\n\n\n\n\n[Too fast/slow, timing adjustments needed]"
+  },
+  {
+    "objectID": "learning-outcomes/daily-outcomes/template.html#integration-with-other-materials",
+    "href": "learning-outcomes/daily-outcomes/template.html#integration-with-other-materials",
+    "title": "[DAY], Week [X] Learning Outcomes",
+    "section": "",
+    "text": "Lecture: [lectures/week-X/day-[topic].qmd]\nReading: [readings/week-X/[reading-name].qmd]\nStepping Stone: [stepping-stones/week-X/day-[activity].qmd]\nLab: [labs/week-X/[lab-name].qmd]"
+  },
+  {
+    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html",
+    "href": "learning-outcomes/weekly-reviews/week-01-review.html",
+    "title": "",
+    "section": "",
+    "text": "Code"
+  },
+  {
+    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#what-actually-happened",
+    "href": "learning-outcomes/weekly-reviews/week-01-review.html#what-actually-happened",
+    "title": "",
+    "section": "What Actually Happened",
+    "text": "What Actually Happened\n\nMonday\n\nCovered: [List what was actually covered in class]\nSkipped: [List what was planned but not covered]\nAdded: [List any additional content that wasn’t planned]\nTime Issues: [Any timing problems or pacing issues]\nStudent Engagement: [How well students responded to the material]\n\n\n\nWednesday\n\nCovered: [List what was actually covered in class]\nSkipped: [List what was planned but not covered]\nAdded: [List any additional content that wasn’t planned]\nTime Issues: [Any timing problems or pacing issues]\nStudent Engagement: [How well students responded to the material]\n\n\n\nFriday\n\nCovered: [List what was actually covered in class]\nSkipped: [List what was planned but not covered]\nAdded: [List any additional content that wasn’t planned]\nTime Issues: [Any timing problems or pacing issues]\nStudent Engagement: [How well students responded to the material]"
+  },
+  {
+    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#learning-outcomes-assessment",
+    "href": "learning-outcomes/weekly-reviews/week-01-review.html#learning-outcomes-assessment",
+    "title": "",
+    "section": "Learning Outcomes Assessment",
+    "text": "Learning Outcomes Assessment\n\nSuccessfully Achieved\n\n[CO1.1]: [Evidence of achievement]\n[TS1.1]: [Evidence of achievement]\n[PS1.1]: [Evidence of achievement]\n\n\n\nPartially Achieved\n\n[CO2.1]: [What was covered vs. what was planned]\n[TS2.1]: [What was covered vs. what was planned]\n\n\n\nNot Achieved (Carry Forward)\n\n[CO3.1]: [Will be covered in Week 2]\n[PS2.1]: [Will be covered in Week 2]"
+  },
+  {
+    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#adjustments-for-next-week",
+    "href": "learning-outcomes/weekly-reviews/week-01-review.html#adjustments-for-next-week",
+    "title": "",
+    "section": "Adjustments for Next Week",
+    "text": "Adjustments for Next Week\n\nCarry-Forward Items\n\n[Item 1: What to cover next week from this week’s skipped content]\n[Item 2: Another carry-forward item]\n\n\n\nPacing Adjustments\n\n[Adjustment 1: How to adjust pacing for next week]\n[Adjustment 2: Another pacing adjustment]\n\n\n\nContent Prioritization\n\n[Priority 1: What’s most important for next week]\n[Priority 2: What can be reduced or expanded]"
+  },
+  {
+    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#student-feedback-observations",
+    "href": "learning-outcomes/weekly-reviews/week-01-review.html#student-feedback-observations",
+    "title": "",
+    "section": "Student Feedback & Observations",
+    "text": "Student Feedback & Observations\n\nWhat Students Struggled With\n\n[Challenge 1: Common student difficulties]\n[Challenge 2: Another common issue]\n\n\n\nWhat Students Excelled At\n\n[Strength 1: Areas where students performed well]\n[Strength 2: Another area of strength]\n\n\n\nQuestions & Concerns\n\n[Question 1: Common student questions]\n[Question 2: Another common question]"
+  },
+  {
+    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#technical-issues-solutions",
+    "href": "learning-outcomes/weekly-reviews/week-01-review.html#technical-issues-solutions",
+    "title": "",
+    "section": "Technical Issues & Solutions",
+    "text": "Technical Issues & Solutions\n\nSoftware/Environment Problems\n\n[Issue 1: Technical problems encountered]\n[Solution 1: How it was resolved]\n\n\n\nResource Access Issues\n\n[Issue 1: Problems with course materials or access]\n[Solution 1: How it was resolved]"
+  },
+  {
+    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#recommendations-for-future-weeks",
+    "href": "learning-outcomes/weekly-reviews/week-01-review.html#recommendations-for-future-weeks",
+    "title": "",
+    "section": "Recommendations for Future Weeks",
+    "text": "Recommendations for Future Weeks\n\nWeek 2 Adjustments\n\n[Adjustment 1: Specific changes for Week 2]\n[Adjustment 2: Another specific change]\n\n\n\nLong-term Considerations\n\n[Consideration 1: Things to keep in mind for the semester]\n[Consideration 2: Another long-term consideration]"
+  },
+  {
+    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#files-updated-this-week",
+    "href": "learning-outcomes/weekly-reviews/week-01-review.html#files-updated-this-week",
+    "title": "",
+    "section": "Files Updated This Week",
+    "text": "Files Updated This Week\n\n[learning-outcomes/daily-outcomes/week-01/monday-outcomes.md]\n[learning-outcomes/daily-outcomes/week-01/wednesday-outcomes.md]\n[learning-outcomes/daily-outcomes/week-01/friday-outcomes.md]\n[lectures/week-01/monday-intro.qmd]\n[lectures/week-01/wednesday-[topic].qmd]\n[lectures/week-01/friday-[topic].qmd]"
+  },
+  {
+    "objectID": "learning-outcomes/weekly-reviews/week-01-review.html#next-week-preview",
+    "href": "learning-outcomes/weekly-reviews/week-01-review.html#next-week-preview",
+    "title": "",
+    "section": "Next Week Preview",
+    "text": "Next Week Preview\n\nMonday Focus: [Main topic for next Monday]\nWednesday Focus: [Main topic for next Wednesday]\nFriday Focus: [Main topic for next Friday]\nKey Preparation: [What to prepare for next week]"
+  },
+  {
+    "objectID": "stepping-stones/week-01/friday-quiz.html",
+    "href": "stepping-stones/week-01/friday-quiz.html",
+    "title": "Week 1 Friday Quiz",
+    "section": "",
+    "text": "Question: What are the 9 steps in a professional data science project?\nInstructions: List all 9 steps in order. Be as specific as possible.\n\n\n\n\nPlease write your answer below:\nThe 9 steps in a professional data science project are:\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis quiz is based on the content covered in Monday’s lecture about professional data science practices.\nNote: This quiz will be administered in class on Friday, August 29th."
+  },
+  {
+    "objectID": "stepping-stones/week-01/friday-quiz.html#professional-data-science-project-steps",
+    "href": "stepping-stones/week-01/friday-quiz.html#professional-data-science-project-steps",
+    "title": "Week 1 Friday Quiz",
+    "section": "",
+    "text": "Question: What are the 9 steps in a professional data science project?\nInstructions: List all 9 steps in order. Be as specific as possible."
+  },
+  {
+    "objectID": "stepping-stones/week-01/friday-quiz.html#answer-space",
+    "href": "stepping-stones/week-01/friday-quiz.html#answer-space",
+    "title": "Week 1 Friday Quiz",
+    "section": "",
+    "text": "Please write your answer below:\nThe 9 steps in a professional data science project are:"
+  },
+  {
+    "objectID": "stepping-stones/week-01/friday-quiz.html#reference",
+    "href": "stepping-stones/week-01/friday-quiz.html#reference",
+    "title": "Week 1 Friday Quiz",
+    "section": "",
+    "text": "This quiz is based on the content covered in Monday’s lecture about professional data science practices.\nNote: This quiz will be administered in class on Friday, August 29th."
+  },
+  {
+    "objectID": "stepping-stones/template.html",
+    "href": "stepping-stones/template.html",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "Duration: [X] minutes\nType: [Quiz/Demo/Discussion/Exercise]\nLearning Objectives: [List specific objectives for this activity]\n\n\n\n[Clear, step-by-step instructions for the activity]\n\n\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n\n\n\n\n[Reflection question 1]\n[Reflection question 2]\n[Reflection question 3]\n\n\n\n\n\n\n\n[Instructions for applying concepts from the activity]\n\n\n\n\n[Instructions for how to submit or complete the activity]\n\n\n\n\nResource 1\nResource 2\nResource 3"
+  },
+  {
+    "objectID": "stepping-stones/template.html#activity-overview",
+    "href": "stepping-stones/template.html#activity-overview",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "Duration: [X] minutes\nType: [Quiz/Demo/Discussion/Exercise]\nLearning Objectives: [List specific objectives for this activity]"
+  },
+  {
+    "objectID": "stepping-stones/template.html#instructions",
+    "href": "stepping-stones/template.html#instructions",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "[Clear, step-by-step instructions for the activity]"
+  },
+  {
+    "objectID": "stepping-stones/template.html#section-1-activity-content",
+    "href": "stepping-stones/template.html#section-1-activity-content",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "[Question or prompt]\nYour Answer:\n[Space for student response]\n\n\n\n[Question or prompt]\nYour Answer:\n[Space for student response]"
+  },
+  {
+    "objectID": "stepping-stones/template.html#section-2-reflection",
+    "href": "stepping-stones/template.html#section-2-reflection",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "[Reflection question 1]\n[Reflection question 2]\n[Reflection question 3]"
+  },
+  {
+    "objectID": "stepping-stones/template.html#section-3-application",
+    "href": "stepping-stones/template.html#section-3-application",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "[Instructions for applying concepts from the activity]"
+  },
+  {
+    "objectID": "stepping-stones/template.html#submission",
+    "href": "stepping-stones/template.html#submission",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "[Instructions for how to submit or complete the activity]"
+  },
+  {
+    "objectID": "stepping-stones/template.html#resources",
+    "href": "stepping-stones/template.html#resources",
+    "title": "[ACTIVITY TITLE]",
+    "section": "",
+    "text": "Resource 1\nResource 2\nResource 3"
+  },
+  {
+    "objectID": "lectures/week-01/monday-template.html#lecture-title",
+    "href": "lectures/week-01/monday-template.html#lecture-title",
+    "title": "[LECTURE TITLE]",
+    "section": "[LECTURE TITLE]",
+    "text": "[LECTURE TITLE]\n[COURSE CODE]: [COURSE TITLE]\n\n[Speaker notes for introduction]"
+  },
+  {
+    "objectID": "lectures/week-01/monday-template.html#todays-learning-outcomes",
+    "href": "lectures/week-01/monday-template.html#todays-learning-outcomes",
+    "title": "[LECTURE TITLE]",
+    "section": "Today’s Learning Outcomes",
+    "text": "Today’s Learning Outcomes\nBy the end of today, you will be able to:\n\n[Learning outcome 1]\n[Learning outcome 2]\n[Learning outcome 3]\n[Learning outcome 4]\n\n\n[Speaker notes for learning outcomes]"
+  },
+  {
+    "objectID": "lectures/week-01/monday-template.html#topic-1",
+    "href": "lectures/week-01/monday-template.html#topic-1",
+    "title": "[LECTURE TITLE]",
+    "section": "[TOPIC 1]",
+    "text": "[TOPIC 1]\nKey Concepts:\n\n[Concept 1]\n[Concept 2]\n[Concept 3]\n\nImportant Points:\n\n[Point 1]\n[Point 2]\n[Point 3]\n\n\n[Speaker notes for topic 1]"
+  },
+  {
+    "objectID": "lectures/week-01/monday-template.html#topic-2",
+    "href": "lectures/week-01/monday-template.html#topic-2",
+    "title": "[LECTURE TITLE]",
+    "section": "[TOPIC 2]",
+    "text": "[TOPIC 2]\n# Example code block\nimport pandas as pd\nimport numpy as np\n\n# Your code here\nKey Takeaways: - [Takeaway 1] - [Takeaway 2] - [Takeaway 3]\n\n[Speaker notes for topic 2 with code explanation]"
+  },
+  {
+    "objectID": "lectures/week-01/monday-template.html#topic-3",
+    "href": "lectures/week-01/monday-template.html#topic-3",
+    "title": "[LECTURE TITLE]",
+    "section": "[TOPIC 3]",
+    "text": "[TOPIC 3]\n[SUBTOPIC 3.1]\n\n[Detail 1]\n[Detail 2]\n[Detail 3]\n\n[SUBTOPIC 3.2]\n\n[Detail 1]\n[Detail 2]\n[Detail 3]\n\n\n[Speaker notes for topic 3]"
+  },
+  {
+    "objectID": "lectures/week-01/monday-template.html#summary",
+    "href": "lectures/week-01/monday-template.html#summary",
+    "title": "[LECTURE TITLE]",
+    "section": "Summary",
+    "text": "Summary\nWhat We Covered:\n\n[Summary point 1]\n[Summary point 2]\n[Summary point 3]\n\nNext Steps:\n\n[Next step 1]\n[Next step 2]\n[Next step 3]\n\n\n[Speaker notes for summary and next steps]"
+  },
+  {
+    "objectID": "lectures/week-01/monday-template.html#questions",
+    "href": "lectures/week-01/monday-template.html#questions",
+    "title": "[LECTURE TITLE]",
+    "section": "Questions?",
+    "text": "Questions?\nOffice Hours: [Schedule]\nNext Class: [Next topic]\n\n[Speaker notes for Q&A session]"
+  },
+  {
+    "objectID": "calendar.html",
+    "href": "calendar.html",
+    "title": "Course Calendar",
+    "section": "",
+    "text": "Day\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nAug 25\nIntroduction & Professional Data Science\nLecture | Slides\n\n\nWednesday\nAug 27\nProject 1, GitHub\nLecture | Reading\n\n\nThursday\nAug 28\nLab: Team formation, Introduction to VS Code and GitHub\nLab\n\n\nFriday\nAug 29\nQuiz: Professional DS Project Steps\nQuiz | Question: What are Rosanna’s 9 steps in a professional DS project?\n\n\nWeekly\n-\nStepping Stone: Professional Data Science\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 2\nLabor Day - No Class\n-\n\n\nWednesday\nSep 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 5\nLab: Topic TBD\nLab\n\n\nFriday\nSep 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 9\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 11\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 12\nLab: Topic TBD\nLab\n\n\nFriday\nSep 13\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 16\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 18\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 19\nLab: Topic TBD\nLab\n\n\nFriday\nSep 20\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 23\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 25\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 26\nLab: Topic TBD\nLab\n\n\nFriday\nSep 27\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 30\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 2\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 3\nLab: Topic TBD\nLab\n\n\nFriday\nOct 4\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 7\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 9\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 10\nLab: Topic TBD\nLab\n\n\nFriday\nOct 11\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 14\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 16\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 17\nLab: Topic TBD\nLab\n\n\nFriday\nOct 18\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 21\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 23\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 24\nLab: Topic TBD\nLab\n\n\nFriday\nOct 25\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 28\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 30\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 31\nLab: Topic TBD\nLab\n\n\nFriday\nNov 1\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 4\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 6\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 7\nLab: Topic TBD\nLab\n\n\nFriday\nNov 8\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 11\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 13\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 14\nLab: Topic TBD\nLab\n\n\nFriday\nNov 15\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 18\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 20\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 21\nLab: Topic TBD\nLab\n\n\nFriday\nNov 22\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 25\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 27\nThanksgiving Break - No Class\n-\n\n\nThursday\nNov 28\nThanksgiving Break - No Lab\n-\n\n\nFriday\nNov 29\nThanksgiving Break - No Class\n-\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 2\nTopic TBD\nLecture | Reading\n\n\nWednesday\nDec 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nDec 5\nLab: Topic TBD\nLab\n\n\nFriday\nDec 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 15\nFinal Project Presentations\nFinal Exam Time: 3:00-4:50 PM in BSS 302\n\n\n\n\n\n\n\n\n\nLab Sessions: Thursdays 5:00-6:50 PM in BSS 315\nLecture Sessions: Monday, Wednesday, Friday 4:00-4:50 PM in BSS 302\nOffice Hours: Monday 2:00-3:50 PM and Wednesday 1:00-2:50 PM in BSS 334\nStepping Stones: Weekly formative assessments and activities\nProjects: Three major team projects throughout the semester"
+  },
+  {
+    "objectID": "calendar.html#fall-2025-schedule",
+    "href": "calendar.html#fall-2025-schedule",
+    "title": "Course Calendar",
+    "section": "",
+    "text": "Day\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nAug 25\nIntroduction & Professional Data Science\nLecture | Slides\n\n\nWednesday\nAug 27\nProject 1, GitHub\nLecture | Reading\n\n\nThursday\nAug 28\nLab: Team formation, Introduction to VS Code and GitHub\nLab\n\n\nFriday\nAug 29\nQuiz: Professional DS Project Steps\nQuiz | Question: What are Rosanna’s 9 steps in a professional DS project?\n\n\nWeekly\n-\nStepping Stone: Professional Data Science\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 2\nLabor Day - No Class\n-\n\n\nWednesday\nSep 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 5\nLab: Topic TBD\nLab\n\n\nFriday\nSep 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 9\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 11\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 12\nLab: Topic TBD\nLab\n\n\nFriday\nSep 13\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 16\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 18\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 19\nLab: Topic TBD\nLab\n\n\nFriday\nSep 20\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 23\nTopic TBD\nLecture | Reading\n\n\nWednesday\nSep 25\nTopic TBD\nLecture | Reading\n\n\nThursday\nSep 26\nLab: Topic TBD\nLab\n\n\nFriday\nSep 27\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nSep 30\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 2\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 3\nLab: Topic TBD\nLab\n\n\nFriday\nOct 4\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 7\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 9\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 10\nLab: Topic TBD\nLab\n\n\nFriday\nOct 11\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 14\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 16\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 17\nLab: Topic TBD\nLab\n\n\nFriday\nOct 18\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 21\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 23\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 24\nLab: Topic TBD\nLab\n\n\nFriday\nOct 25\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nOct 28\nTopic TBD\nLecture | Reading\n\n\nWednesday\nOct 30\nTopic TBD\nLecture | Reading\n\n\nThursday\nOct 31\nLab: Topic TBD\nLab\n\n\nFriday\nNov 1\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 4\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 6\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 7\nLab: Topic TBD\nLab\n\n\nFriday\nNov 8\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 11\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 13\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 14\nLab: Topic TBD\nLab\n\n\nFriday\nNov 15\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 18\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 20\nTopic TBD\nLecture | Reading\n\n\nThursday\nNov 21\nLab: Topic TBD\nLab\n\n\nFriday\nNov 22\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nNov 25\nTopic TBD\nLecture | Reading\n\n\nWednesday\nNov 27\nThanksgiving Break - No Class\n-\n\n\nThursday\nNov 28\nThanksgiving Break - No Lab\n-\n\n\nFriday\nNov 29\nThanksgiving Break - No Class\n-\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 2\nTopic TBD\nLecture | Reading\n\n\nWednesday\nDec 4\nTopic TBD\nLecture | Reading\n\n\nThursday\nDec 5\nLab: Topic TBD\nLab\n\n\nFriday\nDec 6\nTopic TBD\nLecture | Reading\n\n\nWeekly\n-\nStepping Stone: Topic TBD\nStepping Stone\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nDay\nDate\nTopic\nMaterials\n\n\n\n\nMonday\nDec 15\nFinal Project Presentations\nFinal Exam Time: 3:00-4:50 PM in BSS 302"
+  },
+  {
+    "objectID": "calendar.html#notes",
+    "href": "calendar.html#notes",
+    "title": "Course Calendar",
+    "section": "",
+    "text": "Lab Sessions: Thursdays 5:00-6:50 PM in BSS 315\nLecture Sessions: Monday, Wednesday, Friday 4:00-4:50 PM in BSS 302\nOffice Hours: Monday 2:00-3:50 PM and Wednesday 1:00-2:50 PM in BSS 334\nStepping Stones: Weekly formative assessments and activities\nProjects: Three major team projects throughout the semester"
+  },
+  {
     "objectID": "readings/template.html",
     "href": "readings/template.html",
     "title": "[READING TITLE]",
@@ -894,5 +831,68 @@
     "title": "[READING TITLE]",
     "section": "",
     "text": "[Include any references or citations used in this reading]"
+  },
+  {
+    "objectID": "labs/week-01/lab-template.html",
+    "href": "labs/week-01/lab-template.html",
+    "title": "[LAB TITLE]",
+    "section": "",
+    "text": "Duration: [X] hours\nPrerequisites: [List any prerequisites]\nLearning Objectives: [List specific objectives for this lab]\n\n\n\n\n\n\n[Software 1]\n[Software 2]\n[Software 3]\n\n\n\n\n# Setup commands\npip install [package1] [package2]\n\n\n\n\n\n\nObjective: [What students will accomplish]\nInstructions:\n\n[Step 1]\n[Step 2]\n[Step 3]\n\nCode Template:\n# Your code here\nimport pandas as pd\n\n# Exercise 1 code\nExpected Output:\n[Describe what students should see]\n\n\n\nObjective: [What students will accomplish]\nInstructions:\n\n[Step 1]\n[Step 2]\n[Step 3]\n\nCode Template:\n# Your code here\nExpected Output:\n[Describe what students should see]\n\n\n\n\n\n\n[Description of challenge problem]\nRequirements: - [Requirement 1] - [Requirement 2] - [Requirement 3]\n\n\n\n\n\n\n\n[File 1] - [Description]\n[File 2] - [Description]\n[File 3] - [Description]\n\n\n\n\n[How to submit the lab]\n\n\n\n\n\n\nIssue 1: [Description] - Solution: [Solution]\nIssue 2: [Description] - Solution: [Solution]\n\n\n\n\n\nResource 1\nResource 2\nResource 3\n\n\n\n\n\n\n\nComponent\nPoints\nCriteria\n\n\n\n\n[Component 1]\n[X]\n[Criteria]\n\n\n[Component 2]\n[X]\n[Criteria]\n\n\n[Component 3]\n[X]\n[Criteria]\n\n\nTotal\n[X]"
+  },
+  {
+    "objectID": "labs/week-01/lab-template.html#lab-overview",
+    "href": "labs/week-01/lab-template.html#lab-overview",
+    "title": "[LAB TITLE]",
+    "section": "",
+    "text": "Duration: [X] hours\nPrerequisites: [List any prerequisites]\nLearning Objectives: [List specific objectives for this lab]"
+  },
+  {
+    "objectID": "labs/week-01/lab-template.html#setup-instructions",
+    "href": "labs/week-01/lab-template.html#setup-instructions",
+    "title": "[LAB TITLE]",
+    "section": "",
+    "text": "[Software 1]\n[Software 2]\n[Software 3]\n\n\n\n\n# Setup commands\npip install [package1] [package2]"
+  },
+  {
+    "objectID": "labs/week-01/lab-template.html#section-1-lab-exercises",
+    "href": "labs/week-01/lab-template.html#section-1-lab-exercises",
+    "title": "[LAB TITLE]",
+    "section": "",
+    "text": "Objective: [What students will accomplish]\nInstructions:\n\n[Step 1]\n[Step 2]\n[Step 3]\n\nCode Template:\n# Your code here\nimport pandas as pd\n\n# Exercise 1 code\nExpected Output:\n[Describe what students should see]\n\n\n\nObjective: [What students will accomplish]\nInstructions:\n\n[Step 1]\n[Step 2]\n[Step 3]\n\nCode Template:\n# Your code here\nExpected Output:\n[Describe what students should see]"
+  },
+  {
+    "objectID": "labs/week-01/lab-template.html#section-2-challenge-problems",
+    "href": "labs/week-01/lab-template.html#section-2-challenge-problems",
+    "title": "[LAB TITLE]",
+    "section": "",
+    "text": "[Description of challenge problem]\nRequirements: - [Requirement 1] - [Requirement 2] - [Requirement 3]"
+  },
+  {
+    "objectID": "labs/week-01/lab-template.html#section-3-submission",
+    "href": "labs/week-01/lab-template.html#section-3-submission",
+    "title": "[LAB TITLE]",
+    "section": "",
+    "text": "[File 1] - [Description]\n[File 2] - [Description]\n[File 3] - [Description]\n\n\n\n\n[How to submit the lab]"
+  },
+  {
+    "objectID": "labs/week-01/lab-template.html#troubleshooting",
+    "href": "labs/week-01/lab-template.html#troubleshooting",
+    "title": "[LAB TITLE]",
+    "section": "",
+    "text": "Issue 1: [Description] - Solution: [Solution]\nIssue 2: [Description] - Solution: [Solution]"
+  },
+  {
+    "objectID": "labs/week-01/lab-template.html#resources",
+    "href": "labs/week-01/lab-template.html#resources",
+    "title": "[LAB TITLE]",
+    "section": "",
+    "text": "Resource 1\nResource 2\nResource 3"
+  },
+  {
+    "objectID": "labs/week-01/lab-template.html#grading-rubric",
+    "href": "labs/week-01/lab-template.html#grading-rubric",
+    "title": "[LAB TITLE]",
+    "section": "",
+    "text": "Component\nPoints\nCriteria\n\n\n\n\n[Component 1]\n[X]\n[Criteria]\n\n\n[Component 2]\n[X]\n[Criteria]\n\n\n[Component 3]\n[X]\n[Criteria]\n\n\nTotal\n[X]"
   }
 ]
