@@ -1337,95 +1337,18 @@
     "text": "This lab will be graded on attendance and participation. Complete all exercises to the best of your ability and send Rosanna the link to your team repository when it is set-up, ideally before lab on 9/4."
   },
   {
-    "objectID": "lectures/week-01/monday-lecture.html#agenda",
-    "href": "lectures/week-01/monday-lecture.html#agenda",
-    "title": "DATA 311 - Applied Data Analysis",
-    "section": "Agenda",
-    "text": "Agenda\n\nIntroduction of people\nActivity: What Makes a Data Science Project Professional?\nSyllabus: two teams and three projects"
+    "objectID": "license.html",
+    "href": "license.html",
+    "title": "License",
+    "section": "",
+    "text": "Unless otherwise noted, all materials on this website are licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\n\nYou are free to:\n\nShare - copy and redistribute the material in any medium or format\nAdapt - remix, transform, and build upon the material\n\nUnder the following terms:\n\nAttribution - You must give appropriate credit to Dr. Rosanna Overholser, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial - You may not use the material for commercial purposes.\n\nNo additional restrictions - You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\n\n\nWhen using or adapting these materials, please provide attribution in the following format:\n\nThis work is based on materials by Dr. Rosanna Overholser for DATA 311: Applied Data Analysis, licensed under CC BY-NC 4.0.\n\n\n\n\nThe page-banner photograph, Best of Humboldt, is by Cal Poly Humboldt on Flickr and is all rights reserved. It is not covered by the CC BY-NC license for these course materials.\n\n\n\nRemixed materials will be noted with their original source and license. When remixing these materials, you must comply with both this license and the original source license.\n\n\n\nIf you have questions about using these materials or need clarification on the license terms, please contact Dr. Rosanna Overholser at rho3@humboldt.edu."
   },
   {
-    "objectID": "stepping-stones/week-09/activity-09-simple.html#learning-objectives",
-    "href": "stepping-stones/week-09/activity-09-simple.html#learning-objectives",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "Learning Objectives",
-    "text": "Learning Objectives\nBy the end of this activity, you will be able to:\n\nExplore data and create visualizations in Google Colab\nConvert Jupyter notebooks to Quarto documents\nConfigure Quarto presentations with appropriate YAML settings\nChoose the best slide format for administrative audiences\nCreate professional, reproducible presentations from exploratory work"
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09-simple.html#the-scenario",
-    "href": "stepping-stones/week-09/activity-09-simple.html#the-scenario",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "The Scenario",
-    "text": "The Scenario\nSuppose you’ve been asked by the Math Department Chair to create a reproducible presentation that ca be used annually to report on student data. The presentation needs to:\n\nShow current year incoming student data (Freshman vs Transfer)\nDisplay 5-year historical trends for student outcomes\nBe easily updated each year with new data\nPresent information clearly to faculty in the math department\n\nYour Workflow: Start with data exploration in a notebook in Google Colab, then convert to a professional Quarto presentation."
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09-simple.html#part-1-data-exploration-in-google-colab",
-    "href": "stepping-stones/week-09/activity-09-simple.html#part-1-data-exploration-in-google-colab",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "Part 1: Data Exploration in Google Colab",
-    "text": "Part 1: Data Exploration in Google Colab\nIn Colab, set up your notebook, load the dataset, clean, wrangle the data, and create visualizations.\nAfter you are happy with your summary, save and download the notebook\n\nSave your work: File → Save\nDownload as .ipynb: File → Download → Download .ipynb\nSave to your computer: Choose a location that makes sense for you"
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09-simple.html#part-2-converting-to-quarto-in-vs-code",
-    "href": "stepping-stones/week-09/activity-09-simple.html#part-2-converting-to-quarto-in-vs-code",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "Part 2: Converting to Quarto in VS Code",
-    "text": "Part 2: Converting to Quarto in VS Code\nStep 1: VS Code Setup\nInstall Required Software: 1. VS Code: Download from code.visualstudio.com 2. Quarto: Download from quarto.org 3. Python Extension: Install Python extension in VS Code 4. Quarto Extension: Install Quarto extension in VS Code\nVerify Installation:\n# Open terminal in VS Code and check installations\nquarto --version\npython --version\nStep 2: Open Your Notebook in VS Code\n\nOpen VS Code\nOpen your .ipynb file: File → Open → Select your downloaded notebook\nReview your work: Make sure all cells ran successfully in Colab\n\nStep 3: Convert to Quarto Document\n\nSave as .qmd: File → Save As → Change extension to .qmd\nChoose location: Save in a place that right for your project"
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09-simple.html#part-3-configure-quarto-presentation",
-    "href": "stepping-stones/week-09/activity-09-simple.html#part-3-configure-quarto-presentation",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "Part 3: Configure Quarto Presentation",
-    "text": "Part 3: Configure Quarto Presentation\nStep 1: Add YAML Header\nPut YAML at beginning of your document, something like this:\n---\ntitle: \"Math Department Student Analytics\"\nsubtitle: \"Annual Report 2024\"\nauthor: \"Your Name\"\ndate: today\nformat:\n  revealjs:\n    theme: default\n    transition: slide\n    navigation-mode: linear\n    footer: \"Math Department Analytics\"\n    slide-number: true\nexecute:\n  echo: true\n  warning: false\n  message: false\n---\nStep 2: Quarto Slide Format Options\nChoose the format that best serves your client:\nOption A: RevealJS\nformat:\n  revealjs:\n    theme: default\n    transition: slide\n    navigation-mode: linear\n    footer: \"Math Department Analytics\"\nWhy RevealJS? - Professional appearance - Works in any web browser - Easy to share via URL - Familiar to academic audiences\nOption B: Beamer (PDF)\nformat:\n  beamer:\n    theme: Madrid\n    colortheme: beaver\nWhen to use Beamer: - If your client is a mathematician\nOption C: PowerPoint\nformat:\n  pptx:\n    reference-doc: template.pptx\nWhen to use PowerPoint: - For easy editing after generation - When Microsoft Office integration is needed\nStep 3: Add Slide Breaks\nAdd --- between sections to create slide breaks, for example:\n# Title Slide Content Here\n\n---\n\n## Enrollment Trends\nWhere are we gaining students? \nHow does that compare to previous years?\n\n---\n\n## Graduation Trends\nWho is graduating?\nWho is not graduating?\nHow does this compare to previous years?\nHow long is the average time to graduation?\n\n---\n\n## Retention Trends\nWhere are we losing students?\nHow does that compare to previous years?\n\n---\n\n## Discussion\nNext steps and action items\nStep 4: Configure Code Execution\nAdd execution options to your code chunks:\n#| echo: false\n#| fig-width: 10\n#| fig-height: 6\n#| fig-cap: \"Incoming Students by Type\"\n\n# Your visualization code here\nKey execution options: - echo: false - Hide code, show only output - fig-width: 10 - Control figure width - fig-height: 6 - Control figure height - fig-cap: Caption - Add figure captions"
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09-simple.html#part-4-render-your-presentation",
-    "href": "stepping-stones/week-09/activity-09-simple.html#part-4-render-your-presentation",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "Part 4: Render Your Presentation",
-    "text": "Part 4: Render Your Presentation\nTest Your Quarto Document\n\nPreview your document: Use the Quarto extension preview\nCheck for errors: Look for any rendering issues\nVerify slide breaks: Make sure --- creates proper slide divisions\n\nRender to Final Format\nFor RevealJS (HTML):\nquarto render your-document.qmd\nFor Beamer (PDF):\nquarto render your-document.qmd --to beamer\nFor PowerPoint:\nquarto render your-document.qmd --to pptx\nReview Your Output\n\nCheck formatting: Are your charts displaying correctly?\nVerify slide flow: Does the presentation tell a coherent story?\nTest navigation: Can you move between slides smoothly?\n\nYour final presentation is up to you: what data summaries for the two majors you think the math, statistics and data science faculty should be looking at once a year together at their combined department retreat?"
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09.html#learning-objectives",
-    "href": "stepping-stones/week-09/activity-09.html#learning-objectives",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "Learning Objectives",
-    "text": "Learning Objectives\nBy the end of this activity, you will be able to:\n\nExplore data and create visualizations in Google Colab\nConvert Jupyter notebooks to Quarto documents\nConfigure Quarto presentations with appropriate YAML settings\nChoose the best slide format for administrative audiences\nCreate professional, reproducible presentations from exploratory work"
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09.html#the-scenario",
-    "href": "stepping-stones/week-09/activity-09.html#the-scenario",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "The Scenario",
-    "text": "The Scenario\nSuppose you’ve been asked by the Math Department Chair to create a reproducible presentation that ca be used annually to report on student data. The presentation needs to:\n\nShow current year incoming student data (Freshman vs Transfer)\nDisplay 5-year historical trends for student outcomes\nBe easily updated each year with new data\nPresent information clearly to faculty in the math department\n\nYour Workflow: Start with data exploration in a notebook in Google Colab, then convert to a professional Quarto presentation."
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09.html#part-1-data-exploration-in-google-colab",
-    "href": "stepping-stones/week-09/activity-09.html#part-1-data-exploration-in-google-colab",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "Part 1: Data Exploration in Google Colab",
-    "text": "Part 1: Data Exploration in Google Colab\nIn Colab, set up your notebook, load the dataset, clean, wrangle the data, and create visualizations.\nAfter you are happy with your summary, save and download the notebook\n\nSave your work: File → Save\nDownload as .ipynb: File → Download → Download .ipynb\nSave to your computer: Choose a location that makes sense for you"
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09.html#part-2-converting-to-quarto-in-vs-code",
-    "href": "stepping-stones/week-09/activity-09.html#part-2-converting-to-quarto-in-vs-code",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "Part 2: Converting to Quarto in VS Code",
-    "text": "Part 2: Converting to Quarto in VS Code\nStep 1: VS Code Setup\nInstall Required Software: 1. VS Code: Download from code.visualstudio.com 2. Quarto: Download from quarto.org 3. Python Extension: Install Python extension in VS Code 4. Quarto Extension: Install Quarto extension in VS Code\nVerify Installation:\n# Open terminal in VS Code and check installations\nquarto --version\npython --version\nStep 2: Open Your Notebook in VS Code\n\nOpen VS Code\nOpen your .ipynb file: File → Open → Select your downloaded notebook\nReview your work: Make sure all cells ran successfully in Colab\n\nStep 3: Convert to Quarto Document\n\nSave as .qmd: File → Save As → Change extension to .qmd\nChoose location: Save in a place that right for your project"
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09.html#part-3-configure-quarto-presentation",
-    "href": "stepping-stones/week-09/activity-09.html#part-3-configure-quarto-presentation",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "Part 3: Configure Quarto Presentation",
-    "text": "Part 3: Configure Quarto Presentation\nStep 1: Add YAML Header\nPut YAML at beginning of your document, something like this:\n---\ntitle: \"Math Department Student Analytics\"\nsubtitle: \"Annual Report 2024\"\nauthor: \"Your Name\"\ndate: today\nformat:\n  revealjs:\n    theme: default\n    transition: slide\n    navigation-mode: linear\n    footer: \"Math Department Analytics\"\n    slide-number: true\nexecute:\n  echo: true\n  warning: false\n  message: false\n---\nStep 2: Quarto Slide Format Options\nChoose the format that best serves your client:\nOption A: RevealJS\nformat:\n  revealjs:\n    theme: default\n    transition: slide\n    navigation-mode: linear\n    footer: \"Math Department Analytics\"\nWhy RevealJS? - Professional appearance - Works in any web browser - Easy to share via URL - Familiar to academic audiences\nOption B: Beamer (PDF)\nformat:\n  beamer:\n    theme: Madrid\n    colortheme: beaver\nWhen to use Beamer: - If your client is a mathematician\nOption C: PowerPoint\nformat:\n  pptx:\n    reference-doc: template.pptx\nWhen to use PowerPoint: - For easy editing after generation - When Microsoft Office integration is needed\nStep 3: Add Slide Breaks\nAdd --- between sections to create slide breaks, for example:\n# Title Slide Content Here\n\n---\n\n\n## Enrollment Trends\nWhere are we gaining students? \nHow does that compare to previous years?\n\n---\n\n## Graduation Trends\nWho is graduating?\nWho is not graduating?\nHow does this compare to previous years?\nHow long is the average time to graduation?\n\n---\n\n## Retention Trends\nWhere are we losing students?\nHow does that compare to previous years?\n\n\n---\n\n## Discussion\nNext steps and action items\nStep 4: Configure Code Execution\nAdd execution options to your code chunks:\n#| echo: false\n#| fig-width: 10\n#| fig-height: 6\n#| fig-cap: \"Incoming Students by Type\"\n\n# Your visualization code here\nKey execution options: - echo: false - Hide code, show only output - fig-width: 10 - Control figure width - fig-height: 6 - Control figure height - fig-cap: Caption - Add figure captions"
-  },
-  {
-    "objectID": "stepping-stones/week-09/activity-09.html#part-4-render-your-presentation",
-    "href": "stepping-stones/week-09/activity-09.html#part-4-render-your-presentation",
-    "title": "Mini-project: Math Department Student Data Presentation",
-    "section": "Part 4: Render Your Presentation",
-    "text": "Part 4: Render Your Presentation\nTest Your Quarto Document\n\nPreview your document: Use the Quarto extension preview\nCheck for errors: Look for any rendering issues\nVerify slide breaks: Make sure --- creates proper slide divisions\n\nRender to Final Format\nFor RevealJS (HTML):\nquarto render your-document.qmd\nFor Beamer (PDF):\nquarto render your-document.qmd --to beamer\nFor PowerPoint:\nquarto render your-document.qmd --to pptx\nReview Your Output\n\nCheck formatting: Are your charts displaying correctly?\nVerify slide flow: Does the presentation tell a coherent story?\nTest navigation: Can you move between slides smoothly?\n\nYour final presentation is up to you: what data summaries for the two majors you think the math, statistics and data science faculty should be looking at once a year together at their combined department retreat?"
+    "objectID": "license.html#creative-commons-attribution-noncommercial-4.0-international-cc-by-nc-4.0",
+    "href": "license.html#creative-commons-attribution-noncommercial-4.0-international-cc-by-nc-4.0",
+    "title": "License",
+    "section": "",
+    "text": "Unless otherwise noted, all materials on this website are licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\n\nYou are free to:\n\nShare - copy and redistribute the material in any medium or format\nAdapt - remix, transform, and build upon the material\n\nUnder the following terms:\n\nAttribution - You must give appropriate credit to Dr. Rosanna Overholser, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial - You may not use the material for commercial purposes.\n\nNo additional restrictions - You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\n\n\nWhen using or adapting these materials, please provide attribution in the following format:\n\nThis work is based on materials by Dr. Rosanna Overholser for DATA 311: Applied Data Analysis, licensed under CC BY-NC 4.0.\n\n\n\n\nThe page-banner photograph, Best of Humboldt, is by Cal Poly Humboldt on Flickr and is all rights reserved. It is not covered by the CC BY-NC license for these course materials.\n\n\n\nRemixed materials will be noted with their original source and license. When remixing these materials, you must comply with both this license and the original source license.\n\n\n\nIf you have questions about using these materials or need clarification on the license terms, please contact Dr. Rosanna Overholser at rho3@humboldt.edu."
   },
   {
     "objectID": "schedule.html",
@@ -1482,19 +1405,5 @@
     "title": "Resources",
     "section": "",
     "text": "Download this page as PDF\n\nTextbook\nVeridical Data Science: The Practice of Responsible Data Analysis and Decision Making by Bin Yu and Rebecca L. Barter (free online), plus readings provided in Canvas and under readings/.\n\n\nTechnology\n\nPython 3.8+ with VS Code\nGitHub account (use a non-humboldt.edu email so access continues after graduation)\nSupabase account (free tier)\nStreamlit Community Cloud account (free)\nUniversity Google account\n\nIf you need a laptop, consider Cal Poly Humboldt’s Reusable Office Supply Exchange (R.O.S.E.).\n\n\nLearning outcomes\nCourse-level and daily outcomes remain available under learning-outcomes/.\n\n\nReadings and labs\n\nReadings\nLabs\nStepping stones\n\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "license.html",
-    "href": "license.html",
-    "title": "License",
-    "section": "",
-    "text": "Unless otherwise noted, all materials on this website are licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\n\nYou are free to:\n\nShare - copy and redistribute the material in any medium or format\nAdapt - remix, transform, and build upon the material\n\nUnder the following terms:\n\nAttribution - You must give appropriate credit to Dr. Rosanna Overholser, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial - You may not use the material for commercial purposes.\n\nNo additional restrictions - You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\n\n\nWhen using or adapting these materials, please provide attribution in the following format:\n\nThis work is based on materials by Dr. Rosanna Overholser for DATA 311: Applied Data Analysis, licensed under CC BY-NC 4.0.\n\n\n\n\nThe page-banner photograph, Best of Humboldt, is by Cal Poly Humboldt on Flickr and is all rights reserved. It is not covered by the CC BY-NC license for these course materials.\n\n\n\nRemixed materials will be noted with their original source and license. When remixing these materials, you must comply with both this license and the original source license.\n\n\n\nIf you have questions about using these materials or need clarification on the license terms, please contact Dr. Rosanna Overholser at rho3@humboldt.edu."
-  },
-  {
-    "objectID": "license.html#creative-commons-attribution-noncommercial-4.0-international-cc-by-nc-4.0",
-    "href": "license.html#creative-commons-attribution-noncommercial-4.0-international-cc-by-nc-4.0",
-    "title": "License",
-    "section": "",
-    "text": "Unless otherwise noted, all materials on this website are licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\n\nYou are free to:\n\nShare - copy and redistribute the material in any medium or format\nAdapt - remix, transform, and build upon the material\n\nUnder the following terms:\n\nAttribution - You must give appropriate credit to Dr. Rosanna Overholser, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial - You may not use the material for commercial purposes.\n\nNo additional restrictions - You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\n\n\nWhen using or adapting these materials, please provide attribution in the following format:\n\nThis work is based on materials by Dr. Rosanna Overholser for DATA 311: Applied Data Analysis, licensed under CC BY-NC 4.0.\n\n\n\n\nThe page-banner photograph, Best of Humboldt, is by Cal Poly Humboldt on Flickr and is all rights reserved. It is not covered by the CC BY-NC license for these course materials.\n\n\n\nRemixed materials will be noted with their original source and license. When remixing these materials, you must comply with both this license and the original source license.\n\n\n\nIf you have questions about using these materials or need clarification on the license terms, please contact Dr. Rosanna Overholser at rho3@humboldt.edu."
   }
 ]
