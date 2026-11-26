@@ -79,7 +79,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-e3adbaa939bcd423dddc8c8a834270b4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-50eb5b89b0de81519140945548e2bba6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -173,12 +173,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="quick-start" class="level2">
 <h2 class="anchored" data-anchor-id="quick-start">Quick Start</h2>
 <ul>
-<li><a href="./schedule.html"><strong>Course Schedule</strong></a> - Weekly schedule and course materials</li>
+<li><a href="./schedule.html"><strong>Course Schedule</strong></a> - Weekly schedule</li>
 <li><a href="./syllabus.html"><strong>Course Syllabus</strong></a> - Detailed course information and policies</li>
-<li><a href="./lectures.html"><strong>Lectures</strong></a> - Lecture materials by week</li>
-<li><a href="./assessments.html"><strong>Assessments</strong></a> - Quizzes and projects</li>
-<li><a href="./resources.html"><strong>Resources</strong></a> - Textbook, tools, and readings</li>
 </ul>
+<p>Handouts, labs, and project materials are posted in Canvas.</p>
 </section>
 <section id="course-overview" class="level2">
 <h2 class="anchored" data-anchor-id="course-overview">Course Overview</h2>
@@ -238,7 +236,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </tr>
 </tbody>
 </table>
-<p>Weekly quizzes are based on lab, lecture, and assigned reading/videos. Stepping stones scaffold the projects and count toward project grades (not a separate category). There is no midterm or written final exam; Project 3 is presented in the final-exam slot. Details: <a href="./assessments.html">Assessments</a>.</p>
+<p>Weekly quizzes are based on lab, lecture, and assigned reading/videos. Stepping stones scaffold the projects and count toward project grades (not a separate category). There is no midterm or written final exam; Project 3 is presented in the final-exam slot. Details are in the syllabus and on Canvas.</p>
 
 
 <!-- -->
@@ -721,51 +719,50 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a><span class="fu">## Quick Start</span></span>
 <span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">**Course Schedule**</span><span class="co">](schedule.qmd)</span> - Weekly schedule and course materials</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">**Course Schedule**</span><span class="co">](schedule.qmd)</span> - Weekly schedule</span>
 <span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">**Course Syllabus**</span><span class="co">](syllabus.qmd)</span> - Detailed course information and policies</span>
-<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">**Lectures**</span><span class="co">](lectures.qmd)</span> - Lecture materials by week</span>
-<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">**Assessments**</span><span class="co">](assessments.qmd)</span> - Quizzes and projects</span>
-<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">**Resources**</span><span class="co">](resources.qmd)</span> - Textbook, tools, and readings</span>
-<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="fu">## Course Overview</span></span>
-<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>**Course:** DATA 311 - Applied Data Analysis\</span>
-<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>**Term:** Fall 2026 (August 24–December 11)\</span>
-<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>**Credits:** 4 units\</span>
-<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>**Lecture:** DATA 311-10 (42776) — MoWeFr 9:00–9:50 a.m., HGH 225\</span>
-<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a>**Lab:** DATA 311-11 (42777) — Thursday 9:00–10:50 a.m., BSS 315</span>
-<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a><span class="fu">## Three Major Projects</span></span>
-<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a><span class="fu">### Project 1: Database Design &amp; Stakeholder Communication (Weeks 1-6)</span></span>
-<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a>Design and implement a data collection system for campus waste audits. You'll work with facilities staff to define sustainability metrics, compare and contrast at least two data storage solutions, and deliver a professional report making a recommendation for the campus system.</span>
-<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a><span class="fu">### Project 2: Interactive Dashboard Development (Weeks 6-10)</span></span>
-<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a>Build a deployable Streamlit dashboard using cleaned campus transportation and housing data. The dashboard can help the user answer: for prospective students, "should I bring a car to campus"? You'll meet with IT staff to determine appropriate privacy measures before putting real data in your dashboard.</span>
-<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a><span class="fu">### Project 3: Predictive Modeling &amp; Uncertainty (Weeks 11-15)</span></span>
-<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a>Help quantify carbon emissions under different forest management techniques by implementing a simple machine learning model for biomass prediction using linear regression and kNN. You'll work with a research scientist at Schatz Energy Research Center to select an evaluation metric and then try your hand at feature engineering before quantifying the prediction uncertainty in your model. The deliverable will be a fully reproducible presentation on **Friday, December 18, 8:00–9:50 a.m., HGH 225**.</span>
-<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a><span class="fu">## Instructor Information</span></span>
-<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>**Instructor:** Dr. Rosanna Overholser\</span>
-<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>**Office:** BSS 334\</span>
-<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>**Email:** rho3\@humboldt.edu\</span>
-<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a>**Office Hours:** Wednesdays 12:30–2:30 p.m. in the Learning Center (first floor of the library); Thursdays 11:00–11:50 a.m. in BSS 334; or by appointment</span>
-<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a><span class="fu">## Course Grades</span></span>
-<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Component <span class="pp">|</span> Weight <span class="pp">|</span></span>
-<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a><span class="pp">|-----------|--------|</span></span>
-<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Quizzes   <span class="pp">|</span> 40%    <span class="pp">|</span></span>
-<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Project 1 <span class="pp">|</span> 20%    <span class="pp">|</span></span>
-<span id="cb1-60"><a href="#cb1-60" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Project 2 <span class="pp">|</span> 20%    <span class="pp">|</span></span>
-<span id="cb1-61"><a href="#cb1-61" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Project 3 <span class="pp">|</span> 20%    <span class="pp">|</span></span>
-<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-63"><a href="#cb1-63" aria-hidden="true" tabindex="-1"></a>Weekly quizzes are based on lab, lecture, and assigned reading/videos. Stepping stones scaffold the projects and count toward project grades (not a separate category). There is no midterm or written final exam; Project 3 is presented in the final-exam slot. Details: <span class="co">[</span><span class="ot">Assessments</span><span class="co">](assessments.qmd)</span>.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>Handouts, labs, and project materials are posted in Canvas.</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a><span class="fu">## Course Overview</span></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>**Course:** DATA 311 - Applied Data Analysis\</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a>**Term:** Fall 2026 (August 24–December 11)\</span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a>**Credits:** 4 units\</span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a>**Lecture:** DATA 311-10 (42776) — MoWeFr 9:00–9:50 a.m., HGH 225\</span>
+<span id="cb1-30"><a href="#cb1-30" aria-hidden="true" tabindex="-1"></a>**Lab:** DATA 311-11 (42777) — Thursday 9:00–10:50 a.m., BSS 315</span>
+<span id="cb1-31"><a href="#cb1-31" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-32"><a href="#cb1-32" aria-hidden="true" tabindex="-1"></a><span class="fu">## Three Major Projects</span></span>
+<span id="cb1-33"><a href="#cb1-33" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-34"><a href="#cb1-34" aria-hidden="true" tabindex="-1"></a><span class="fu">### Project 1: Database Design &amp; Stakeholder Communication (Weeks 1-6)</span></span>
+<span id="cb1-35"><a href="#cb1-35" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-36"><a href="#cb1-36" aria-hidden="true" tabindex="-1"></a>Design and implement a data collection system for campus waste audits. You'll work with facilities staff to define sustainability metrics, compare and contrast at least two data storage solutions, and deliver a professional report making a recommendation for the campus system.</span>
+<span id="cb1-37"><a href="#cb1-37" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-38"><a href="#cb1-38" aria-hidden="true" tabindex="-1"></a><span class="fu">### Project 2: Interactive Dashboard Development (Weeks 6-10)</span></span>
+<span id="cb1-39"><a href="#cb1-39" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-40"><a href="#cb1-40" aria-hidden="true" tabindex="-1"></a>Build a deployable Streamlit dashboard using cleaned campus transportation and housing data. The dashboard can help the user answer: for prospective students, "should I bring a car to campus"? You'll meet with IT staff to determine appropriate privacy measures before putting real data in your dashboard.</span>
+<span id="cb1-41"><a href="#cb1-41" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-42"><a href="#cb1-42" aria-hidden="true" tabindex="-1"></a><span class="fu">### Project 3: Predictive Modeling &amp; Uncertainty (Weeks 11-15)</span></span>
+<span id="cb1-43"><a href="#cb1-43" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-44"><a href="#cb1-44" aria-hidden="true" tabindex="-1"></a>Help quantify carbon emissions under different forest management techniques by implementing a simple machine learning model for biomass prediction using linear regression and kNN. You'll work with a research scientist at Schatz Energy Research Center to select an evaluation metric and then try your hand at feature engineering before quantifying the prediction uncertainty in your model. The deliverable will be a fully reproducible presentation on **Friday, December 18, 8:00–9:50 a.m., HGH 225**.</span>
+<span id="cb1-45"><a href="#cb1-45" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-46"><a href="#cb1-46" aria-hidden="true" tabindex="-1"></a><span class="fu">## Instructor Information</span></span>
+<span id="cb1-47"><a href="#cb1-47" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-48"><a href="#cb1-48" aria-hidden="true" tabindex="-1"></a>**Instructor:** Dr. Rosanna Overholser\</span>
+<span id="cb1-49"><a href="#cb1-49" aria-hidden="true" tabindex="-1"></a>**Office:** BSS 334\</span>
+<span id="cb1-50"><a href="#cb1-50" aria-hidden="true" tabindex="-1"></a>**Email:** rho3\@humboldt.edu\</span>
+<span id="cb1-51"><a href="#cb1-51" aria-hidden="true" tabindex="-1"></a>**Office Hours:** Wednesdays 12:30–2:30 p.m. in the Learning Center (first floor of the library); Thursdays 11:00–11:50 a.m. in BSS 334; or by appointment</span>
+<span id="cb1-52"><a href="#cb1-52" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-53"><a href="#cb1-53" aria-hidden="true" tabindex="-1"></a><span class="fu">## Course Grades</span></span>
+<span id="cb1-54"><a href="#cb1-54" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-55"><a href="#cb1-55" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Component <span class="pp">|</span> Weight <span class="pp">|</span></span>
+<span id="cb1-56"><a href="#cb1-56" aria-hidden="true" tabindex="-1"></a><span class="pp">|-----------|--------|</span></span>
+<span id="cb1-57"><a href="#cb1-57" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Quizzes   <span class="pp">|</span> 40%    <span class="pp">|</span></span>
+<span id="cb1-58"><a href="#cb1-58" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Project 1 <span class="pp">|</span> 20%    <span class="pp">|</span></span>
+<span id="cb1-59"><a href="#cb1-59" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Project 2 <span class="pp">|</span> 20%    <span class="pp">|</span></span>
+<span id="cb1-60"><a href="#cb1-60" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Project 3 <span class="pp">|</span> 20%    <span class="pp">|</span></span>
+<span id="cb1-61"><a href="#cb1-61" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-62"><a href="#cb1-62" aria-hidden="true" tabindex="-1"></a>Weekly quizzes are based on lab, lecture, and assigned reading/videos. Stepping stones scaffold the projects and count toward project grades (not a separate category). There is no midterm or written final exam; Project 3 is presented in the final-exam slot. Details are in the syllabus and on Canvas.</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 

@@ -4,42 +4,42 @@
     "href": "syllabus.html",
     "title": "Course Syllabus",
     "section": "",
-    "text": "Download this page as PDF"
+    "text": "Category\nDetails\n\n\n\n\nInstructor\nRosanna Overholser\n\n\nOffice\nBSS 334\n\n\nPhone\n707-826-4020\n\n\nEmail\nrosanna.overholser@humboldt.edu\n\n\nLecture\nMWF 4-4:50pm in BSS 302\n\n\nLab\nTh. 5-6:50 in BSS 315\n\n\nOffice Hours\nMonday 2:00-3:50pm and Wednesday 1:00-2:50pm in BSS 334. We may move to BSS 312 if my office is too small. I’m also happy to meet by appointment - just email me to find a time.\n\n\n\n\n\n\nThis team- and project-based course provides an opportunity to work through the entire data analysis pipeline in an applied context. Three modules cover (1) cleaning and exploring data, (2) visualizing data and (3) prediction, validation and uncertainty estimation. Students will advance written and verbal communication skills by reporting their findings.\nPre-requisites: DATA 271 and CS 325\n\n\n\nTextbook:  Veridical Data Science: The Practice of Responsible Data Analysis and Decision Making by Bin Yu and Rebecca L. Barter, available for free online, and readings provided in Canvas.\nTechnology: You’ll want the use of a computer outside of our lab time either your own, one from the Data Science program or one you check out from the front desk of the library. If you don’t have a laptop, please consider obtaining one through Cal Poly Humboldt’s Reusable Office Supply Exchange (R.O.S.E) program: they refurbish laptops from the community and then distribute them to students.\n\nPython 3.8+ with VS Code\nGitHub Account (free: be sure to use your NON-humboldt.edu email account so you’ll have access after graduation)\nSupabase Account (free tier)\nStreamlit Community Cloud Account (free)\nUniversity Google Account\n\n\n\n\nAt Cal Poly Humboldt, a unit of “lecture” represents approximately three hours of work per week: one in-class and two out-of-class.  A unit of “activity” also represents approximately three hours of work per week, but two of these hours will be in-class and one out-of-class.  For a course like DATA 311, which has 3 units of lecture, and 1 unit of activity you should be prepared to work outside of class for at least 7 hours each week.\n\n\n\nStudents are responsible for knowing and abiding by the Cal Poly Humboldt policy regarding academic honesty, students caught cheating will receive zero points and be reported to Student Judicial Affairs. I encourage you to work in small groups on the projects, and when preparing for quizzes or exams but the work that you submit for grading must be your own.\n\n\n\nhttp://www2.humboldt.edu/academicprograms/syllabus-addendum-campus-resources-policies\nThe above URL details Cal Poly Humboldt’s attendance policy, add/drop policy, disruptive behavior, emergency procedures, code of conduct, financial aid, disability and counseling and advising services. \n\n\n\nThere will be 3 projects in the class that will allow you to practice applying the new tools you’ll learn in DATA 311 along with tools from your previous coursework.  The stepping stones component will consist of demonstrations in lab (for example, you show and explain a particular part of your code) and in-class quizzes based on a weekly question set.\n\n\n\n\n\nDesign and implement a data collection system for campus waste audits. You’ll work with facilities staff to define sustainability metrics, compare and contrast at least two data storage solutions, and deliver a professional report making a recommendation for the campus system.\n\n\n\nBuild a deployable Streamlit dashboard using campus transportation data. You may choose one of two questions that the dashboard can help the user answer: for prospective students, “should I bring a car to campus” or for current students, “if I’m using a knee scooter, what is the best route from point A to B on campus?”\n\n\n\nHelp quantify carbon emissions under different forest management techniques by implementing a simple machine learning model for biomass prediction using linear regression and kNN. You’ll work with a research scientist at Schatz Energy Research Center to select an evaluation metric and then try your hand at feature engineering before quantifying the prediction uncertainty model. The deliverable will be a fully reproducible presentation of your work at our final exam time.\n\n\n\n\nBy the end of this course, students will be able to:\n\n\n\n\n\n\n\n\n\n\n\nComponent\nWeight\nDescription\n\n\n\n\nStepping Stones\n70%\nIn-class formative assessment (quizzes, demos, discussions) that support your process of making project deliverables.\n\n\n\n\n\n\n\nProject 1\n10%\nReport\n\n\nProject 2\n10%\nDashboard\n\n\nProject 3\n10%\nPresentation on Monday, Dec. 15th from 3-4:50 in BSS 302 (final exam)\n\n\n\nCourse percentage (grade):\n93-100 (A);   90-92 (A-);    87-89 (B+);    83-86 (B);    80-82 (B-);    77-79 (C+);    73-76 (C);   70-72 (C-);   60-69 (D);  Below 60 (F).  \n\n\n\nTo be discussed and agreed upon in the first two weeks of class.  Our agreement will be posted in our Canvas site.\n\n\n\nYou may use AI, such as ChatGPT or Claude, in this course to help you learn the materials or to perform data analyses or on the projects. For work that you do at home that is turned in for a grade I have two requirements: 1) if you used AI, acknowledge this briefly in the document (you don’t need to state in detail how you used AI or give your prompts, just the name of the AI service you used. 2) Be responsible for the correctness and appropriateness of all (AI assisted or not) materials you turn in.\nI may use AI to assist me in my delivery of the course material, such as asking AI to see if an assignment is appropriate for a college level course or if the wording of a quiz question could be improved. I will not use AI to grade your work or use an AI detection tool to check your work.\n\n\n\n(Note, students can find program learning outcomes on the program website, and institution learning outcomes here:\nhttps://academicprograms.humboldt.edu/content/baccalaureate-student-learning-outcomes) \n\n\n\nOutcome\nFull Text\nCoverage\n\n\n\n\nPLO 1\nStudents will demonstrate computational skills to extract different types and quantities of data from multiple sources and create visualizations and other data products for various audiences.\nProject 1 (data extraction), Project 2 (visualizations)\n\n\nPLO 2\nStudents will demonstrate statistical knowledge to build mathematical models and ensure the validity of data and its analysis.\nProject 3 (prediction models, uncertainty)\n\n\nPLO 4\nStudents will demonstrate contemporary computer-based and data-oriented analytical skills and ethical considerations to support a broad synthesis of knowledge including contributions from humanities, sciences and applied sciences, traditional ecological knowledge, and other foundational frameworks for understanding.\nProject 1 (responsible data use), Project 2 (data privacy)\n\n\nPLO 5\nStudents will communicate effectively with a diverse range of audiences.\nProject 1 (facilities report), Project 2 (student dashboard), Project 3 (presentation)\n\n\nCLO 1\nRead a scientific question or problem with a data set and devise an appropriate data analysis plan.\nProject 1, Project 2, Project 3\n\n\nCLO 2\nApply statistical and computational methods including descriptive and inferential statistics, decomposition and clustering to analyze data and to visualize trends and patterns in the data.\nProject 1, Project 2, Project 3\n\n\nCLO 3\nInterpret statistical and computational results in the context of the problem.\nProject 1, Project 2, Project 3\n\n\nCLO 4\nCommunicate in written and oral formats about each step of the data analysis process to a variety of audience levels.\nProject 1, Project 2, Project 3\n\n\nCLO 5\nLearn independently as well as collaboratively. Develop study techniques that include pre- and post-reading of class materials, be able to find background material independently and be able to critically analyze and implement solutions in a team setting.\nProject 2 (documentation, collaboration)\n\n\nCLO 6\nTranslate data analysis experience and knowledge from the course into professional capital such as project portfolio development or interview skills.\nProject 1 (professional report, GitHub documentation), Project 2 (deployable code, README files), Project 3 (model documentation, presentation materials)"
   },
   {
     "objectID": "syllabus.html#course-information",
     "href": "syllabus.html#course-information",
     "title": "Course Syllabus",
-    "section": "Course Information",
-    "text": "Course Information\n\n\n\n\n\n\n\nCategory\nDetails\n\n\n\n\nInstructor\nDr. Rosanna Overholser\n\n\nOffice\nBSS 334\n\n\nPhone\n707-826-4020\n\n\nEmail\nrho3@humboldt.edu\n\n\nLecture\nDATA 311-10 (42776): MoWeFr 9:00–9:50 a.m. in HGH 225\n\n\nLab\nDATA 311-11 (42777): Thursday 9:00–10:50 a.m. in BSS 315\n\n\nTerm\nAugust 24–December 11, 2026\n\n\nOffice Hours\nWednesdays 12:30–2:30 p.m. in the Learning Center (first floor of the library); Thursdays 11:00–11:50 a.m. in BSS 334; or by appointment\n\n\nProject 3 presentations\nFriday, December 18, 2026, 8:00–9:50 a.m., HGH 225"
+    "section": "",
+    "text": "Category\nDetails\n\n\n\n\nInstructor\nRosanna Overholser\n\n\nOffice\nBSS 334\n\n\nPhone\n707-826-4020\n\n\nEmail\nrosanna.overholser@humboldt.edu\n\n\nLecture\nMWF 4-4:50pm in BSS 302\n\n\nLab\nTh. 5-6:50 in BSS 315\n\n\nOffice Hours\nMonday 2:00-3:50pm and Wednesday 1:00-2:50pm in BSS 334. We may move to BSS 312 if my office is too small. I’m also happy to meet by appointment - just email me to find a time."
   },
   {
     "objectID": "syllabus.html#course-description",
     "href": "syllabus.html#course-description",
     "title": "Course Syllabus",
-    "section": "Course Description",
-    "text": "Course Description\nThis team- and project-based course provides an opportunity to work through the entire data analysis pipeline in an applied context. Three modules cover (1) cleaning and exploring data, (2) visualizing data and (3) prediction, validation and uncertainty estimation. Students will advance written and verbal communication skills by reporting their findings.\nPre-requisites: DATA 271 and CS 325"
+    "section": "",
+    "text": "This team- and project-based course provides an opportunity to work through the entire data analysis pipeline in an applied context. Three modules cover (1) cleaning and exploring data, (2) visualizing data and (3) prediction, validation and uncertainty estimation. Students will advance written and verbal communication skills by reporting their findings.\nPre-requisites: DATA 271 and CS 325"
   },
   {
     "objectID": "syllabus.html#learning-objectives",
     "href": "syllabus.html#learning-objectives",
     "title": "Course Syllabus",
-    "section": "Learning Objectives",
-    "text": "Learning Objectives\nBy the end of this course, students will be able to:"
+    "section": "",
+    "text": "By the end of this course, students will be able to:"
   },
   {
     "objectID": "syllabus.html#assessment-structure",
     "href": "syllabus.html#assessment-structure",
     "title": "Course Syllabus",
-    "section": "Assessment Structure",
-    "text": "Assessment Structure\n\n\n\n\n\n\n\n\nComponent\nWeight\nDescription\n\n\n\n\nQuizzes\n40%\nWeekly quizzes based on lab, lecture, and assigned reading/videos\n\n\nProject 1\n20%\nReport (scaffold via stepping stones)\n\n\nProject 2\n20%\nDashboard (scaffold via stepping stones)\n\n\nProject 3\n20%\nPresentation in the final-exam slot (scaffold via stepping stones)\n\n\n\nCourse percentage (grade):\n93-100 (A); 90-92 (A-); 87-89 (B+); 83-86 (B); 80-82 (B-); 77-79 (C+); 73-76 (C); 70-72 (C-); 60-69 (D); Below 60 (F)."
+    "section": "",
+    "text": "Component\nWeight\nDescription\n\n\n\n\nStepping Stones\n70%\nIn-class formative assessment (quizzes, demos, discussions) that support your process of making project deliverables.\n\n\n\n\n\n\n\nProject 1\n10%\nReport\n\n\nProject 2\n10%\nDashboard\n\n\nProject 3\n10%\nPresentation on Monday, Dec. 15th from 3-4:50 in BSS 302 (final exam)\n\n\n\nCourse percentage (grade):\n93-100 (A);   90-92 (A-);    87-89 (B+);    83-86 (B);    80-82 (B-);    77-79 (C+);    73-76 (C);   70-72 (C-);   60-69 (D);  Below 60 (F)."
   },
   {
     "objectID": "syllabus.html#required-materials",
     "href": "syllabus.html#required-materials",
     "title": "Course Syllabus",
-    "section": "Required Materials",
-    "text": "Required Materials\nTextbook: Veridical Data Science: The Practice of Responsible Data Analysis and Decision Making by Bin Yu and Rebecca L. Barter, available for free online, and other readings provided in Canvas.\nTechnology: You’ll want the use of a computer outside of our lab time either your own, one from the Data Science program or one you check out from the front desk of the library. If you don’t have a laptop, please consider obtaining one through Cal Poly Humboldt’s Reusable Office Supply Exchange (R.O.S.E) program: they refurbish laptops from the community and then distribute them to students.\n\nPython 3.8+ with VS Code\nGitHub Account (free: be sure to use your NON-humboldt.edu email account so you’ll have access after graduation)\nCampus Oracle Server as used in CS 325 or Supabase Account (free tier)\nStreamlit Community Cloud Account (free)\nUniversity Google Account"
+    "section": "",
+    "text": "Textbook:  Veridical Data Science: The Practice of Responsible Data Analysis and Decision Making by Bin Yu and Rebecca L. Barter, available for free online, and readings provided in Canvas.\nTechnology: You’ll want the use of a computer outside of our lab time either your own, one from the Data Science program or one you check out from the front desk of the library. If you don’t have a laptop, please consider obtaining one through Cal Poly Humboldt’s Reusable Office Supply Exchange (R.O.S.E) program: they refurbish laptops from the community and then distribute them to students.\n\nPython 3.8+ with VS Code\nGitHub Account (free: be sure to use your NON-humboldt.edu email account so you’ll have access after graduation)\nSupabase Account (free tier)\nStreamlit Community Cloud Account (free)\nUniversity Google Account"
   },
   {
     "objectID": "syllabus.html#quick-links",
@@ -424,7 +424,7 @@
     "href": "index.html#quick-start",
     "title": "DATA 311 - Applied Data Analysis",
     "section": "Quick Start",
-    "text": "Quick Start\n\nCourse Schedule - Weekly schedule and course materials\nCourse Syllabus - Detailed course information and policies\nLectures - Lecture materials by week\nAssessments - Quizzes and projects\nResources - Textbook, tools, and readings"
+    "text": "Quick Start\n\nCourse Schedule - Weekly schedule\nCourse Syllabus - Detailed course information and policies\n\nHandouts, labs, and project materials are posted in Canvas."
   },
   {
     "objectID": "index.html#course-overview",
@@ -445,7 +445,7 @@
     "href": "index.html#course-grades",
     "title": "DATA 311 - Applied Data Analysis",
     "section": "Course Grades",
-    "text": "Course Grades\n\n\n\nComponent\nWeight\n\n\n\n\nQuizzes\n40%\n\n\nProject 1\n20%\n\n\nProject 2\n20%\n\n\nProject 3\n20%\n\n\n\nWeekly quizzes are based on lab, lecture, and assigned reading/videos. Stepping stones scaffold the projects and count toward project grades (not a separate category). There is no midterm or written final exam; Project 3 is presented in the final-exam slot. Details: Assessments."
+    "text": "Course Grades\n\n\n\nComponent\nWeight\n\n\n\n\nQuizzes\n40%\n\n\nProject 1\n20%\n\n\nProject 2\n20%\n\n\nProject 3\n20%\n\n\n\nWeekly quizzes are based on lab, lecture, and assigned reading/videos. Stepping stones scaffold the projects and count toward project grades (not a separate category). There is no midterm or written final exam; Project 3 is presented in the final-exam slot. Details are in the syllabus and on Canvas."
   },
   {
     "objectID": "labs/template.html",
@@ -1025,57 +1025,57 @@
     "objectID": "syllabus.html#course-load-and-hourly-commitment-to-study",
     "href": "syllabus.html#course-load-and-hourly-commitment-to-study",
     "title": "Course Syllabus",
-    "section": "Course Load and Hourly Commitment to Study",
-    "text": "Course Load and Hourly Commitment to Study\nAt Cal Poly Humboldt, a unit of “lecture” represents approximately three hours of work per week: one in-class and two out-of-class. A unit of “activity” also represents approximately three hours of work per week, but two of these hours will be in-class and one out-of-class. For a course like DATA 311, which has 3 units of lecture, and 1 unit of activity you should be prepared to work outside of class for at least 7 hours each week."
+    "section": "",
+    "text": "At Cal Poly Humboldt, a unit of “lecture” represents approximately three hours of work per week: one in-class and two out-of-class.  A unit of “activity” also represents approximately three hours of work per week, but two of these hours will be in-class and one out-of-class.  For a course like DATA 311, which has 3 units of lecture, and 1 unit of activity you should be prepared to work outside of class for at least 7 hours each week."
   },
   {
     "objectID": "syllabus.html#academic-integrity",
     "href": "syllabus.html#academic-integrity",
     "title": "Course Syllabus",
-    "section": "Academic Integrity",
-    "text": "Academic Integrity\nStudents are responsible for knowing and abiding by the Cal Poly Humboldt policy regarding academic honesty, students caught cheating will receive zero points and be reported to Student Judicial Affairs. I encourage you to work in small groups on the projects, and when preparing for quizzes or exams but the work that you submit for grading must be your own."
+    "section": "",
+    "text": "Students are responsible for knowing and abiding by the Cal Poly Humboldt policy regarding academic honesty, students caught cheating will receive zero points and be reported to Student Judicial Affairs. I encourage you to work in small groups on the projects, and when preparing for quizzes or exams but the work that you submit for grading must be your own."
   },
   {
     "objectID": "syllabus.html#cal-poly-humboldt-policies-procedures-resources",
     "href": "syllabus.html#cal-poly-humboldt-policies-procedures-resources",
     "title": "Course Syllabus",
-    "section": "Cal Poly Humboldt Policies, Procedures, Resources:",
-    "text": "Cal Poly Humboldt Policies, Procedures, Resources:\nhttp://www2.humboldt.edu/academicprograms/syllabus-addendum-campus-resources-policies\nThe above URL details Cal Poly Humboldt’s attendance policy, add/drop policy, disruptive behavior, emergency procedures, code of conduct, financial aid, disability and counseling and advising services."
+    "section": "",
+    "text": "http://www2.humboldt.edu/academicprograms/syllabus-addendum-campus-resources-policies\nThe above URL details Cal Poly Humboldt’s attendance policy, add/drop policy, disruptive behavior, emergency procedures, code of conduct, financial aid, disability and counseling and advising services."
   },
   {
     "objectID": "syllabus.html#course-structure-and-requirements",
     "href": "syllabus.html#course-structure-and-requirements",
     "title": "Course Syllabus",
-    "section": "Course Structure and Requirements",
-    "text": "Course Structure and Requirements\nThere will be 3 projects in the class that will allow you to practice applying the new tools you’ll learn in DATA 311 along with tools from your previous coursework. Weekly quizzes are based on lab, lecture, and assigned reading/videos. Stepping stones (for example, lab demonstrations where you show and explain part of your code) scaffold the projects."
+    "section": "",
+    "text": "There will be 3 projects in the class that will allow you to practice applying the new tools you’ll learn in DATA 311 along with tools from your previous coursework.  The stepping stones component will consist of demonstrations in lab (for example, you show and explain a particular part of your code) and in-class quizzes based on a weekly question set."
   },
   {
     "objectID": "syllabus.html#three-team-projects",
     "href": "syllabus.html#three-team-projects",
     "title": "Course Syllabus",
-    "section": "Three Team Projects",
-    "text": "Three Team Projects\n\nProject 1: Database Design & Stakeholder Communication (Weeks 1-6)\nDesign and implement a data collection system for campus waste audits. You’ll work with facilities staff to define sustainability metrics, compare and contrast at least two data storage solutions, and deliver a professional report making a recommendation for the campus system.\n\n\nProject 2: Interactive Dashboard Development (Weeks 6-10)\nBuild a deployable Streamlit dashboard using cleaned campus transportation and housing data. The dashboard can help the user answer: for prospective students, “should I bring a car to campus”? You’ll meet with IT staff to determine appropriate privacy measures before putting real data in your dashboard.\n\n\nProject 3: Predictive Modeling & Uncertainty (Weeks 11-15)\nHelp quantify carbon emissions under different forest management techniques by implementing a simple machine learning model for biomass prediction using linear regression and kNN. You’ll work with a research scientist at Schatz Energy Research Center to select an evaluation metric and then try your hand at feature engineering before quantifying the prediction uncertainty model. The deliverable will be a fully reproducible presentation of your work at our final exam time (Friday, December 18, 8:00–9:50 a.m., HGH 225)."
+    "section": "",
+    "text": "Design and implement a data collection system for campus waste audits. You’ll work with facilities staff to define sustainability metrics, compare and contrast at least two data storage solutions, and deliver a professional report making a recommendation for the campus system.\n\n\n\nBuild a deployable Streamlit dashboard using campus transportation data. You may choose one of two questions that the dashboard can help the user answer: for prospective students, “should I bring a car to campus” or for current students, “if I’m using a knee scooter, what is the best route from point A to B on campus?”\n\n\n\nHelp quantify carbon emissions under different forest management techniques by implementing a simple machine learning model for biomass prediction using linear regression and kNN. You’ll work with a research scientist at Schatz Energy Research Center to select an evaluation metric and then try your hand at feature engineering before quantifying the prediction uncertainty model. The deliverable will be a fully reproducible presentation of your work at our final exam time."
   },
   {
     "objectID": "syllabus.html#missed-or-late-work-policies",
     "href": "syllabus.html#missed-or-late-work-policies",
     "title": "Course Syllabus",
-    "section": "Missed or Late Work Policies",
-    "text": "Missed or Late Work Policies\nQuizzes can be made up in Rosanna’s office hours.\nProject stepping stones and deliverables that are missed or late will affect your teammates. The policies for these will therefore be discussed and agreed upon in the first two weeks of class. Our agreement will be posted in our Canvas site."
+    "section": "",
+    "text": "To be discussed and agreed upon in the first two weeks of class.  Our agreement will be posted in our Canvas site."
   },
   {
     "objectID": "syllabus.html#ai-policy",
     "href": "syllabus.html#ai-policy",
     "title": "Course Syllabus",
-    "section": "AI Policy",
-    "text": "AI Policy\nYou may use AI, such as ChatGPT or Claude, in this course to help you learn the materials or to perform data analyses or on the projects. For work that you do at home that is turned in for a grade I have two requirements: 1) if you used AI, acknowledge this briefly in the document (you don’t need to state in detail how you used AI or give your prompts, just the name of the AI service you used. 2) Be responsible for the correctness and appropriateness of all (AI assisted or not) materials you turn in.\nI may use AI to assist me in my delivery of the course material, such as asking AI to see if an assignment is appropriate for a college level course or if the wording of a quiz question could be improved. I will not use AI to grade your work or use an AI detection tool to check your work."
+    "section": "",
+    "text": "You may use AI, such as ChatGPT or Claude, in this course to help you learn the materials or to perform data analyses or on the projects. For work that you do at home that is turned in for a grade I have two requirements: 1) if you used AI, acknowledge this briefly in the document (you don’t need to state in detail how you used AI or give your prompts, just the name of the AI service you used. 2) Be responsible for the correctness and appropriateness of all (AI assisted or not) materials you turn in.\nI may use AI to assist me in my delivery of the course material, such as asking AI to see if an assignment is appropriate for a college level course or if the wording of a quiz question could be improved. I will not use AI to grade your work or use an AI detection tool to check your work."
   },
   {
     "objectID": "syllabus.html#learning-outcomes",
     "href": "syllabus.html#learning-outcomes",
     "title": "Course Syllabus",
-    "section": "Learning Outcomes:",
-    "text": "Learning Outcomes:\n(Note, students can find program learning outcomes on the program website, and institution learning outcomes here:\nhttps://academicprograms.humboldt.edu/content/baccalaureate-student-learning-outcomes)\n\n\n\nOutcome\nFull Text\nCoverage\n\n\n\n\nPLO 1\nStudents will demonstrate computational skills to extract different types and quantities of data from multiple sources and create visualizations and other data products for various audiences.\nProject 1 (data extraction), Project 2 (visualizations)\n\n\nPLO 2\nStudents will demonstrate statistical knowledge to build mathematical models and ensure the validity of data and its analysis.\nProject 3 (prediction models, uncertainty)\n\n\nPLO 4\nStudents will demonstrate contemporary computer-based and data-oriented analytical skills and ethical considerations to support a broad synthesis of knowledge including contributions from humanities, sciences and applied sciences, traditional ecological knowledge, and other foundational frameworks for understanding.\nProject 1 (responsible data use), Project 2 (data privacy)\n\n\nPLO 5\nStudents will communicate effectively with a diverse range of audiences.\nProject 1 (facilities report), Project 2 (student dashboard), Project 3 (presentation)\n\n\nCLO 1\nRead a scientific question or problem with a data set and devise an appropriate data analysis plan.\nProject 1, Project 2, Project 3\n\n\nCLO 2\nApply statistical and computational methods including descriptive and inferential statistics, decomposition and clustering to analyze data and to visualize trends and patterns in the data.\nProject 1, Project 2, Project 3\n\n\nCLO 3\nInterpret statistical and computational results in the context of the problem.\nProject 1, Project 2, Project 3\n\n\nCLO 4\nCommunicate in written and oral formats about each step of the data analysis process to a variety of audience levels.\nProject 1, Project 2, Project 3\n\n\nCLO 5\nLearn independently as well as collaboratively. Develop study techniques that include pre- and post-reading of class materials, be able to find background material independently and be able to critically analyze and implement solutions in a team setting.\nProject 2 (documentation, collaboration)\n\n\nCLO 6\nTranslate data analysis experience and knowledge from the course into professional capital such as project portfolio development or interview skills.\nProject 1 (professional report, GitHub documentation), Project 2 (deployable code, README files), Project 3 (model documentation, presentation materials)"
+    "section": "",
+    "text": "(Note, students can find program learning outcomes on the program website, and institution learning outcomes here:\nhttps://academicprograms.humboldt.edu/content/baccalaureate-student-learning-outcomes) \n\n\n\nOutcome\nFull Text\nCoverage\n\n\n\n\nPLO 1\nStudents will demonstrate computational skills to extract different types and quantities of data from multiple sources and create visualizations and other data products for various audiences.\nProject 1 (data extraction), Project 2 (visualizations)\n\n\nPLO 2\nStudents will demonstrate statistical knowledge to build mathematical models and ensure the validity of data and its analysis.\nProject 3 (prediction models, uncertainty)\n\n\nPLO 4\nStudents will demonstrate contemporary computer-based and data-oriented analytical skills and ethical considerations to support a broad synthesis of knowledge including contributions from humanities, sciences and applied sciences, traditional ecological knowledge, and other foundational frameworks for understanding.\nProject 1 (responsible data use), Project 2 (data privacy)\n\n\nPLO 5\nStudents will communicate effectively with a diverse range of audiences.\nProject 1 (facilities report), Project 2 (student dashboard), Project 3 (presentation)\n\n\nCLO 1\nRead a scientific question or problem with a data set and devise an appropriate data analysis plan.\nProject 1, Project 2, Project 3\n\n\nCLO 2\nApply statistical and computational methods including descriptive and inferential statistics, decomposition and clustering to analyze data and to visualize trends and patterns in the data.\nProject 1, Project 2, Project 3\n\n\nCLO 3\nInterpret statistical and computational results in the context of the problem.\nProject 1, Project 2, Project 3\n\n\nCLO 4\nCommunicate in written and oral formats about each step of the data analysis process to a variety of audience levels.\nProject 1, Project 2, Project 3\n\n\nCLO 5\nLearn independently as well as collaboratively. Develop study techniques that include pre- and post-reading of class materials, be able to find background material independently and be able to critically analyze and implement solutions in a team setting.\nProject 2 (documentation, collaboration)\n\n\nCLO 6\nTranslate data analysis experience and knowledge from the course into professional capital such as project portfolio development or interview skills.\nProject 1 (professional report, GitHub documentation), Project 2 (deployable code, README files), Project 3 (model documentation, presentation materials)"
   },
   {
     "objectID": "lectures/week-01/monday-lecture.html#applied-data-analysis",
@@ -1335,68 +1335,5 @@
     "title": "Hello World!",
     "section": "",
     "text": "This lab will be graded on attendance and participation. Complete all exercises to the best of your ability and send Rosanna the link to your team repository when it is set-up, ideally before lab on 9/4."
-  },
-  {
-    "objectID": "syllabus.html#important-dates",
-    "href": "syllabus.html#important-dates",
-    "title": "Course Syllabus",
-    "section": "Important Dates",
-    "text": "Important Dates\n\n\n\n\n\n\n\nDate\nEvent\n\n\n\n\nAugust 24\nClasses begin\n\n\nSeptember 7\nLabor Day (no class)\n\n\nNovember 11\nVeterans Day (no class)\n\n\nNovember 23–27\nFall break (no class)\n\n\nDecember 11\nLast class meeting\n\n\nDecember 18\nProject 3 presentations, 8:00–9:50 a.m., HGH 225\n\n\n\nSee the schedule for the week-by-week calendar."
-  },
-  {
-    "objectID": "schedule.html",
-    "href": "schedule.html",
-    "title": "Schedule",
-    "section": "",
-    "text": "Download this page as PDF\nLecture: Monday, Wednesday, Friday, 9:00–9:50 a.m., HGH 225.\nLab: Thursday, 9:00–10:50 a.m., BSS 315.\nTerm: August 24–December 11, 2026. Short titles that already have pages are linked; other days are TBD until materials are posted.\n\n\n\nWeek\nMonday\nWednesday\nThursday (lab)\nFriday\n\n\n\n\n1\nAug 24Introduction\nAug 26Project 1 / GitHub\nAug 27Lab: teams, VS Code, GitHub\nAug 28Quiz: professional DS steps\n\n\n2\nAug 31Topic TBD\nSep 2Topic TBD\nSep 3Lab TBD\nSep 4Topic TBD\n\n\n3\nSep 7Labor Day — no class\nSep 9Topic TBD\nSep 10Lab TBD\nSep 11Topic TBD\n\n\n4\nSep 14Topic TBD\nSep 16Topic TBD\nSep 17Lab TBD\nSep 18Topic TBD\n\n\n5\nSep 21Topic TBD\nSep 23Topic TBD\nSep 24Lab TBD\nSep 25Topic TBD\n\n\n6\nSep 28Topic TBD\nSep 30Topic TBD\nOct 1Lab TBD\nOct 2Topic TBD\n\n\n7\nOct 5Topic TBD\nOct 7Topic TBD\nOct 8Lab TBD\nOct 9Topic TBD\n\n\n8\nOct 12Topic TBD\nOct 14Topic TBD\nOct 15Lab TBD\nOct 16Topic TBD\n\n\n9\nOct 19Topic TBD\nOct 21Topic TBD\nOct 22Lab TBD\nOct 23Topic TBD\n\n\n10\nOct 26Topic TBD\nOct 28Topic TBD\nOct 29Lab TBD\nOct 30Topic TBD\n\n\n11\nNov 2Topic TBD\nNov 4Topic TBD\nNov 5Lab TBD\nNov 6Topic TBD\n\n\n12\nNov 9Topic TBD\nNov 11Veterans Day — no class\nNov 12Lab TBD\nNov 13Topic TBD\n\n\n13\nNov 16Topic TBD\nNov 18Topic TBD\nNov 19Lab TBD\nNov 20Topic TBD\n\n\n14\nNov 23Fall break — no class\nNov 25Fall break — no class\nNov 26Fall break — no class\nNov 27Fall break — no class\n\n\n15\nNov 30Topic TBD\nDec 2Topic TBD\nDec 3Lab TBD\nDec 4Topic TBD\n\n\n16\nDec 7Topic TBD\nDec 9Topic TBD\nDec 10Lab TBD\nDec 11Last class\n\n\n\nFinals week: Friday, December 18, 8:00–9:50 a.m., HGH 225 — Project 3 presentations (no written final).\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "assessments.html",
-    "href": "assessments.html",
-    "title": "Assessments",
-    "section": "",
-    "text": "Download this page as PDF\n\nGrading overview\n\n\n\n\n\n\n\n\nComponent\nWeight\nNotes\n\n\n\n\nQuizzes\n40%\nWeekly quizzes based on lab, lecture, and assigned reading/videos\n\n\nProject 1\n20%\nReport (scaffold via stepping stones → deliverable)\n\n\nProject 2\n20%\nDashboard (scaffold via stepping stones → deliverable)\n\n\nProject 3\n20%\nPresentation in the university final-exam slot (scaffold via stepping stones → deliverable; not a written exam)\n\n\n\nThere are no midterms or written final exam. Stepping stones are not a separate grade category: they are the scaffolded checkpoints that build each project, and credit for that work rolls into the corresponding project grade.\n\n\nQuizzes\nWeekly quizzes draw on that week’s lab, lecture, and assigned reading or videos. Quiz materials will be linked here and under quizzes/ as they are posted. Early-term quiz examples live with the stepping-stone materials (for example Week 1 Friday quiz).\n\n\nProjects\n\nProject 1: Database Design & Stakeholder Communication (Weeks 1–7)\nDesign and implement a data collection system for campus waste audits. Deliverable: professional report. Stepping-stone checkpoints support the report and count toward this project’s 20%.\n\n\nProject 2: Interactive Dashboard Development (Weeks 8–11)\nBuild a deployable Streamlit dashboard using campus transportation data. See Project 2 instructions and related role pages. Deliverable: dashboard. Stepping stones scaffold this project’s 20%.\n\n\nProject 3: Predictive Modeling & Uncertainty (Weeks 12–15)\nImplement a simple machine learning model for biomass prediction (linear regression and kNN) and present a reproducible talk in the final-exam slot. Deliverable: presentation. Stepping stones scaffold this project’s 20%.\n\n\n\nStepping stones (scaffolding materials)\nIn-class demos, checkpoints, and practice that feed the projects are collected under stepping-stones/. They support project grades; they are not weighted separately from Quizzes / Projects above.\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "lectures.html",
-    "href": "lectures.html",
-    "title": "Lectures",
-    "section": "",
-    "text": "Download this page as PDF\nDaily materials are organized by week under lectures/. Learning objectives for individual days live on those pages and in learning-outcomes/. See the schedule for the week-by-week calendar."
-  },
-  {
-    "objectID": "lectures.html#week-1",
-    "href": "lectures.html#week-1",
-    "title": "Lectures",
-    "section": "Week 1",
-    "text": "Week 1\n\nMonday lecture\nWednesday lecture\nWednesday activity"
-  },
-  {
-    "objectID": "lectures.html#week-2",
-    "href": "lectures.html#week-2",
-    "title": "Lectures",
-    "section": "Weeks 2–15",
-    "text": "Weeks 2–15\nWeek folders lectures/week-02 … lectures/week-15 are reserved for later materials. Placeholders and drafts may appear there as the term progresses."
-  },
-  {
-    "objectID": "resources.html",
-    "href": "resources.html",
-    "title": "Resources",
-    "section": "",
-    "text": "Download this page as PDF\n\nTextbook\nVeridical Data Science: The Practice of Responsible Data Analysis and Decision Making by Bin Yu and Rebecca L. Barter (free online), plus readings provided in Canvas and under readings/.\n\n\nTechnology\n\nPython 3.8+ with VS Code\nGitHub account (use a non-humboldt.edu email so access continues after graduation)\nSupabase account (free tier)\nStreamlit Community Cloud account (free)\nUniversity Google account\n\nIf you need a laptop, consider Cal Poly Humboldt’s Reusable Office Supply Exchange (R.O.S.E.).\n\n\nLearning outcomes\nCourse-level and daily outcomes remain available under learning-outcomes/.\n\n\nReadings and labs\n\nReadings\nLabs\nStepping stones\n\n\n\n\n\n\n\nReuseCreative Commons Attribution-NonCommercial 4.0 International(View License)"
-  },
-  {
-    "objectID": "license.html",
-    "href": "license.html",
-    "title": "License",
-    "section": "",
-    "text": "Unless otherwise noted, all materials on this website are licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\n\nYou are free to:\n\nShare - copy and redistribute the material in any medium or format\nAdapt - remix, transform, and build upon the material\n\nUnder the following terms:\n\nAttribution - You must give appropriate credit to Dr. Rosanna Overholser, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial - You may not use the material for commercial purposes.\n\nNo additional restrictions - You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\n\n\nWhen using or adapting these materials, please provide attribution in the following format:\n\nThis work is based on materials by Dr. Rosanna Overholser for DATA 311: Applied Data Analysis, licensed under CC BY-NC 4.0.\n\n\n\n\nThe page-banner photograph, Best of Humboldt, is by Cal Poly Humboldt on Flickr and is all rights reserved. It is not covered by the CC BY-NC license for these course materials.\n\n\n\nRemixed materials will be noted with their original source and license. When remixing these materials, you must comply with both this license and the original source license.\n\n\n\nIf you have questions about using these materials or need clarification on the license terms, please contact Dr. Rosanna Overholser at rho3@humboldt.edu."
-  },
-  {
-    "objectID": "license.html#creative-commons-attribution-noncommercial-4.0-international-cc-by-nc-4.0",
-    "href": "license.html#creative-commons-attribution-noncommercial-4.0-international-cc-by-nc-4.0",
-    "title": "License",
-    "section": "",
-    "text": "Unless otherwise noted, all materials on this website are licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.\n\n\nYou are free to:\n\nShare - copy and redistribute the material in any medium or format\nAdapt - remix, transform, and build upon the material\n\nUnder the following terms:\n\nAttribution - You must give appropriate credit to Dr. Rosanna Overholser, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\nNonCommercial - You may not use the material for commercial purposes.\n\nNo additional restrictions - You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.\n\n\n\nWhen using or adapting these materials, please provide attribution in the following format:\n\nThis work is based on materials by Dr. Rosanna Overholser for DATA 311: Applied Data Analysis, licensed under CC BY-NC 4.0.\n\n\n\n\nThe page-banner photograph, Best of Humboldt, is by Cal Poly Humboldt on Flickr and is all rights reserved. It is not covered by the CC BY-NC license for these course materials.\n\n\n\nRemixed materials will be noted with their original source and license. When remixing these materials, you must comply with both this license and the original source license.\n\n\n\nIf you have questions about using these materials or need clarification on the license terms, please contact Dr. Rosanna Overholser at rho3@humboldt.edu."
   }
 ]
